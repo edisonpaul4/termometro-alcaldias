@@ -1,0 +1,8 @@
+id: paute
+nombre: Paute
+eleccion: 2026-11-29
+fin_campana: 2026-11-26
+# Lista cotejada con la papeleta modelo del CNE reproducida por El Mercurio (2026-11-17) y con el
+# buscador de Ecuavisa basado en Voto Informado del CNE; no con una lista publicada directamente por el CNE.
+# Transcripción y procedencia: fuentes/ciudades/paute/cne/.
+candidatos_verificados: true

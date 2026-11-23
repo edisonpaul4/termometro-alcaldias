@@ -301,6 +301,8 @@ class Equipo:
     neutralidad: ProveedorIA
     # Si el transcriptor se niega (p. ej. Gemini corta con RECITATION en documentos oficiales largos)
     transcriptor_respaldo: ProveedorIA | None = None
+    # Si la auditoría de cobertura falla (cuota, corte): otra empresa hace esa segunda vuelta
+    cobertura_respaldo: ProveedorIA | None = None
 
 
 def equipo() -> Equipo:
@@ -316,5 +318,5 @@ def equipo() -> Equipo:
         aj = a if cfg.modelo_jurado_anthropic == cfg.modelo_anthropic else AnthropicIA(cfg.modelo_jurado_anthropic)
     return Equipo(
         extractor=a, transcriptor=g, cobertura=g, jurado=[aj, o, g], enfoques_propone=o, enfoques_valida=a, neutralidad=o,
-        transcriptor_respaldo=aj,
+        transcriptor_respaldo=aj, cobertura_respaldo=o,
     )

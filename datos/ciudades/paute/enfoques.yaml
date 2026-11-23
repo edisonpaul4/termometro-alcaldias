@@ -1,0 +1,225 @@
+# Generado por el pipeline (paso 6)
+enfoques:
+- id: seguridad-coordinacion-institucional
+  tema: seguridad
+  nombre: Coordinar instituciones y operativos
+  descripcion: Fortalecer el Consejo de Seguridad y coordinar planes preventivos y operativos entre instituciones.
+  icono: handshake
+- id: seguridad-vigilancia-e-iluminacion
+  tema: seguridad
+  nombre: Mejorar vigilancia e iluminación
+  descripcion: Ampliar cámaras, tecnología e iluminación para mejorar la seguridad de los espacios públicos.
+  icono: security-camera
+- id: seguridad-comunidad-y-convivencia
+  tema: seguridad
+  nombre: Fortalecer comunidad y convivencia
+  descripcion: Organizar comités y redes vecinales, recuperar espacios y promover cultura y deporte para prevenir delitos.
+  icono: users-three
+- id: movilidad-mantener-vias
+  tema: movilidad
+  nombre: Mantener y mejorar vías
+  descripcion: Priorizar bacheo, pavimentación, drenajes y rehabilitación de calles y caminos existentes.
+  icono: wrench
+- id: movilidad-nuevas-conexiones
+  tema: movilidad
+  nombre: Construir nuevas conexiones
+  descripcion: Ampliar la conexión entre sectores con nuevos puentes, vías y prolongaciones de avenidas.
+  icono: bridge
+- id: movilidad-seguridad-accesibilidad
+  tema: movilidad
+  nombre: Seguridad vial y accesibilidad
+  descripcion: Mejorar aceras, rampas, cruces y señalización para desplazarse con seguridad y sin barreras.
+  icono: person-simple-walk
+- id: movilidad-planificar-gestionar
+  tema: movilidad
+  nombre: Planificar y gestionar recursos
+  descripcion: Organizar las inversiones con planes, diagnósticos, monitoreo vial, maquinaria y financiamiento.
+  icono: clipboard-text
+- id: agua-servicios-mejorar-agua-potable
+  tema: agua-servicios
+  nombre: Mejorar el agua potable
+  descripcion: Ampliar y reparar sistemas de agua potable para llegar a más sectores, reducir pérdidas y evitar cortes.
+  icono: drop
+- id: agua-servicios-ampliar-saneamiento
+  tema: agua-servicios
+  nombre: Ampliar alcantarillado y tratamiento
+  descripcion: Construir y rehabilitar alcantarillado sanitario y pluvial, colectores y tratamiento de aguas residuales.
+  icono: pipe
+- id: agua-servicios-proteger-fuentes-calidad
+  tema: agua-servicios
+  nombre: Proteger fuentes y calidad
+  descripcion: Recuperar fuentes y microcuencas, estudiar la contaminación y vigilar la calidad del agua.
+  icono: leaf
+- id: agua-servicios-fortalecer-gestion
+  tema: agua-servicios
+  nombre: Planificación y gestión hídrica
+  descripcion: Planificar obras, buscar financiamiento, crear normas e información hídrica, capacitar juntas y educar en el
+    agua.
+  icono: clipboard-text
+- id: ambiente-basura-y-reciclaje
+  tema: ambiente
+  nombre: Mejorar basura y reciclaje
+  descripcion: Mejorar la recolección, separación, reciclaje, tratamiento y disposición final de los residuos.
+  icono: recycle
+- id: ambiente-agua-y-naturaleza
+  tema: ambiente
+  nombre: Proteger agua y naturaleza
+  descripcion: Conservar fuentes de agua, recuperar suelos, reforestar y proteger la flora y fauna silvestre.
+  icono: tree
+- id: ambiente-prevencion-de-impactos
+  tema: ambiente
+  nombre: Controlar y prevenir contaminación
+  descripcion: Reforzar normas, inspecciones, control de la minería y educación ambiental para prevenir daños.
+  icono: shield-check
+- id: ambiente-cuidado-animal
+  tema: ambiente
+  nombre: Cuidar a las mascotas
+  descripcion: Ofrecer atención veterinaria, esterilización, vacunación, adopción y educación sobre bienestar animal.
+  icono: paw-print
+- id: empleo-mejorar-produccion
+  tema: empleo
+  nombre: Mejorar la producción
+  descripcion: Priorizar asistencia técnica, capacitación y tecnología para mejorar productos y darles valor agregado.
+  icono: plant
+- id: empleo-mercados-ventas
+  tema: empleo
+  nombre: Ampliar mercados y ventas
+  descripcion: Impulsar mercados, ferias, marcas locales y compras públicas para conectar productores con compradores.
+  icono: storefront
+- id: empleo-apoyar-emprendimientos
+  tema: empleo
+  nombre: Apoyar emprendimientos
+  descripcion: Acompañar la creación y el fortalecimiento de negocios con asesoría, formalización y conexión financiera.
+  icono: rocket-launch
+- id: empleo-alianzas-inversion
+  tema: empleo
+  nombre: Coordinar alianzas e inversión
+  descripcion: Coordinar instituciones y sectores productivos, acordar reglas de apoyo y movilizar inversión para generar
+    empleo.
+  icono: handshake
+- id: espacio-publico-renovar-espacios
+  tema: espacio-publico
+  nombre: Renovar espacios públicos
+  descripcion: Recuperar parques, plazas, riberas y espacios comunitarios con accesibilidad, vegetación y equipamiento.
+  icono: park
+- id: espacio-publico-mejorar-mercados
+  tema: espacio-publico
+  nombre: Mejorar los mercados
+  descripcion: Modernizar y ampliar mercados, mejorar su higiene y organización, y fortalecer la comercialización.
+  icono: storefront
+- id: espacio-publico-planificar-mantener
+  tema: espacio-publico
+  nombre: Planificar y mantener obras
+  descripcion: Organizar las obras por fases y asegurar responsables, recursos y mantenimiento periódico.
+  icono: wrench
+- id: riesgos-planificar-y-regular
+  tema: riesgos
+  nombre: Planificar y regular
+  descripcion: Usar mapas, estudios y normas para incorporar la prevención de riesgos en la planificación y las obras.
+  icono: map-pin
+- id: riesgos-proteger-zonas-vulnerables
+  tema: riesgos
+  nombre: Proteger zonas vulnerables
+  descripcion: Ejecutar obras de mitigación, manejar quebradas y reforestar áreas prioritarias para reducir riesgos.
+  icono: shield-check
+- id: riesgos-preparar-a-la-comunidad
+  tema: riesgos
+  nombre: Preparar a la comunidad
+  descripcion: Impulsar educación preventiva, alertas tempranas, protocolos y simulacros ante incendios y otras emergencias.
+  icono: users-three
+- id: rural-infraestructura-conectividad
+  tema: rural
+  nombre: Mejorar infraestructura y conectividad
+  descripcion: Priorizar redes de agua y alcantarillado, pavimento, vías rurales y acceso a internet en las parroquias.
+  icono: road-horizon
+- id: rural-servicios-cercanos
+  tema: rural
+  nombre: Acercar servicios municipales
+  descripcion: Llevar atención municipal, ferias de servicios y ventanillas de pago a cada parroquia rural.
+  icono: storefront
+- id: rural-produccion-agropecuaria
+  tema: rural
+  nombre: Fortalecer la producción agropecuaria
+  descripcion: Mejorar el riego y la infraestructura productiva e incorporar tecnología y prácticas agrícolas sostenibles.
+  icono: plant
+- id: rural-coordinacion-inversiones
+  tema: rural
+  nombre: Coordinar y distribuir inversiones
+  descripcion: Acordar obras, aportes y mantenimiento entre instituciones y equilibrar la inversión entre territorios.
+  icono: handshake
+- id: transparencia-informacion-publica
+  tema: transparencia
+  nombre: Información pública clara
+  descripcion: Publicar presupuestos, contratos, avances y resultados para conocer y evaluar la gestión municipal.
+  icono: eye
+- id: transparencia-participacion-ciudadana
+  tema: transparencia
+  nombre: Participación y vigilancia ciudadana
+  descripcion: Abrir decisiones y seguimiento a la ciudadanía mediante asambleas, presupuestos participativos y veedurías.
+  icono: users-three
+- id: transparencia-control-recursos
+  tema: transparencia
+  nombre: Control de proyectos y recursos
+  descripcion: Asegurar estudios y financiamiento de proyectos, controlar la contratación y prevenir irregularidades.
+  icono: shield-check
+- id: transparencia-modernizacion-municipal
+  tema: transparencia
+  nombre: Modernización municipal
+  descripcion: Mejorar procesos, sistemas digitales, personal y medios de trabajo para una gestión ágil y medible.
+  icono: desktop
+- id: inclusion-atencion-y-cuidados
+  tema: inclusion
+  nombre: Atención y cuidados
+  descripcion: Ampliar cuidados, atención social y salud preventiva, también en hogares y comunidades alejadas.
+  icono: hand-heart
+- id: inclusion-proteccion-de-derechos
+  tema: inclusion
+  nombre: Protección de derechos
+  descripcion: Prevenir violencias, combatir el trabajo infantil y fortalecer las rutas de protección y acompañamiento.
+  icono: shield-check
+- id: inclusion-autonomia-y-vida-comunitaria
+  tema: inclusion
+  nombre: Autonomía y vida comunitaria
+  descripcion: Promover recreación, encuentro, envejecimiento activo y oportunidades de capacitación y emprendimiento.
+  icono: users-three
+- id: inclusion-organizacion-de-programas-sociales
+  tema: inclusion
+  nombre: Gestión de programas sociales
+  descripcion: Identificar necesidades, asegurar recursos, coordinar instituciones y evaluar los programas sociales.
+  icono: clipboard-text
+- id: cultura-atraer-atender-turistas
+  tema: cultura
+  nombre: Atraer y atender turistas
+  descripcion: Planificar el turismo, promocionar destinos y capacitar a quienes ofrecen servicios turísticos.
+  icono: megaphone
+- id: cultura-rutas-espacios
+  tema: cultura
+  nombre: Rutas, espacios e infraestructura
+  descripcion: Construir rutas, señalización, miradores e infraestructura turística, cultural, deportiva y recreativa.
+  icono: map-pin
+- id: cultura-difundir-patrimonio
+  tema: cultura
+  nombre: Difundir el patrimonio
+  descripcion: Estudiar y dar a conocer el patrimonio material e inmaterial del cantón.
+  icono: scroll
+- id: cultura-actividades-deporte
+  tema: cultura
+  nombre: Activar cultura y deporte
+  descripcion: Organizar talleres, escuelas, festivales, eventos y ligas culturales y deportivas.
+  icono: mask-happy
+- id: vivienda-planificar-el-territorio
+  tema: vivienda
+  nombre: Planificar el territorio
+  descripcion: Actualizar planes de ordenamiento, normas de uso del suelo y catastro para ordenar el crecimiento y evitar
+    zonas de riesgo.
+  icono: map-pin
+- id: vivienda-construir-vivienda-social
+  tema: vivienda
+  nombre: Construir vivienda social
+  descripcion: Planificar y construir viviendas de interés social para personas de bajos ingresos.
+  icono: house
+- id: vivienda-preparar-proyectos-financiables
+  tema: vivienda
+  nombre: Preparar proyectos financiables
+  descripcion: Tener listos estudios y diseños de proyectos estratégicos para conseguir financiamiento.
+  icono: clipboard-text

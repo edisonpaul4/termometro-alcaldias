@@ -1,0 +1,3722 @@
+# Generado por el pipeline. Ediciones: usar revision.yaml
+id: segundo-toledo
+nombre: Segundo Víctor Toledo Calle
+lista: 82-102
+organizacion: Alianza Escribamos una Nueva Historia
+foto: fuentes/ciudades/paute/candidatos/segundo-toledo/foto_2026-11-20.webp
+foto_fuente:
+  url: https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/10111
+  titulo: Foto oficial publicada por el CNE (Voto Informado)
+  consultado: '2026-11-20'
+  archivo: fuentes/ciudades/paute/candidatos/segundo-toledo/foto_2026-11-20.webp
+plan_trabajo:
+  disponible: true
+  fuente:
+    url: https://backend-apps.cne.gob.ec/vi/api/Catalogos/PlanTrabajo/140/10111/4812
+    titulo: Plan de trabajo de Segundo Víctor Toledo Calle — Alcaldía de Paute 2027-2031 (CNE)
+    consultado: '2026-11-20'
+    archivo: fuentes/ciudades/paute/candidatos/segundo-toledo/plan-de-trabajo_2026-11-20.pdf
+  paginas: 22
+  sha256: daeababb71f2a78fcbcc18f6a9064a17c4aaf02fd1547530bbe829abdb32048b
+propuestas:
+- id: segundo-toledo-0fffe219
+  tema: empleo
+  resumen: Implementar la Marca Paute con sello territorial, ferias, mercados, circuitos cortos y promoción de productos locales.
+  cita: Marca Paute y comercialización local Sello territorial; ferias; mercados; circuitos cortos; promoción de productos.
+  pagina: 9
+  cita_verificada: true
+  contexto:
+  - texto: Eje 1. Paute productivo, emprendedor y turístico
+    pagina: 9
+  - texto: Marca implementada y productores vinculados.
+    pagina: 9
+  - texto: Municipio, sector privado, asociaciones y cooperación.
+    pagina: 9
+  enfoques:
+  - empleo-mercados-ventas
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Marca implementada y productores vinculados'' no indica cuántas ferias ni productores.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Marca implementada y productores vinculados» no cuantifica productores ni fija cobertura, y la marca
+          no constituye una obra física única.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Enumera iniciativas como "Sello territorial; ferias; mercados; circuitos cortos" y "productores vinculados"
+          sin definir cantidades, ubicaciones de obras ni metas numéricas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Marca implementada y productores vinculados» describe un resultado esperado sin señalar cuándo se
+          alcanzará.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no establece ninguna fecha, etapa con duración ni plazo para implementar la marca o los espacios
+          de comercialización.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Municipio, sector privado, asociaciones y cooperación'' es genérico sin fuente nombrada ni monto.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, sector privado, asociaciones y cooperación» enumera actores y una referencia genérica a
+          cooperación, sin identificar un financiamiento concreto.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto lista actores generales como "Municipio, sector privado, asociaciones y cooperación", pero
+          no asigna un monto ni una fuente financiera concreta a la propuesta.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Ferias, mercados y desarrollo económico local son competencias municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «sello territorial», las «ferias», los «mercados» y la «promoción de productos» corresponden a funciones
+          municipales de desarrollo económico local.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Impulsar la "comercialización local", "ferias" y "mercados" corresponde a las competencias municipales
+          de desarrollo económico local y abasto.
+- id: segundo-toledo-1edc2876
+  tema: empleo
+  resumen: Crear el programa Paute Emprende con capacitación, formalización, transformación digital, mentoría y conexión financiera
+    para emprendimientos.
+  cita: Paute Emprende Capacitación, formalización, transformación digital, mentoría y conexión financiera.
+  pagina: 9
+  cita_verificada: true
+  contexto:
+  - texto: Ciclos anuales y acompañamiento a emprendimientos.
+    pagina: 19
+  - texto: Emprendimientos atendidos; supervivencia a 12 meses.
+    pagina: 19
+  - texto: Municipio, universidades e instituciones financieras.
+    pagina: 9
+  enfoques:
+  - empleo-apoyar-emprendimientos
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Paute Emprende" es un programa nombrado con componentes, pero sin decir cuántos emprendimientos se
+          atenderán.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Emprendimientos atendidos; supervivencia a 12 meses» identifica indicadores, pero no fija valores
+          objetivo ni cantidades de beneficiarios.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra el programa "Paute Emprende" e indicadores como "Emprendimientos atendidos; supervivencia a
+          12 meses", pero no fija la cantidad o porcentaje que se compromete a lograr.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Ciclos anuales" es una periodicidad y no indica cuándo estará cumplida.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Ciclos anuales» expresa periodicidad y «supervivencia a 12 meses» es un indicador, no una fecha de
+          cumplimiento del programa.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Mencionar "Ciclos anuales" y "supervivencia a 12 meses" refiere a periodicidad e indicador, no a cuándo
+          estará implementado o cumplido el programa.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo nombra actores ("Municipio, universidades e instituciones financieras") sin monto ni mecanismo
+          de pago.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Conexión financiera» y «Municipio, universidades e instituciones financieras» no especifican un monto,
+          una fuente asignada ni un mecanismo concreto de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto lista "Municipio, universidades e instituciones financieras" como actores involucrados,
+          sin especificar montos ni mecanismos concretos de financiamiento del programa.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El fomento de emprendimientos y el desarrollo económico local son competencia municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «capacitación, formalización, transformación digital, mentoría» para emprendimientos se enmarca
+          en la promoción municipal del desarrollo económico local.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Impulsar un programa de "Capacitación, formalización, transformación digital, mentoría" para emprendedores
+          se enmarca en la competencia municipal de desarrollo económico local.
+- id: segundo-toledo-3e64d482
+  tema: transparencia
+  resumen: Dedicar los primeros 120 días a levantar líneas base, auditar proyectos, priorizar territorialmente y programar
+    finanzas.
+  cita: Los primeros 120 días se dedicarán a líneas base, auditoría de proyectos, priorización territorial y programación
+    financiera.
+  pagina: 9
+  cita_verificada: true
+  enfoques:
+  - transparencia-control-recursos
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Describe actividades preparatorias (líneas base, auditoría, priorización) sin cantidad ni resultado
+          verificable.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Líneas base, auditoría de proyectos, priorización territorial y programación financiera» enumera actividades
+          sin cuantificar sus productos ni su cobertura.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Enumera actividades generales como "líneas base, auditoría de proyectos, priorización territorial y
+          programación financiera" sin precisar cantidades ni entregables verificables.
+    plazo:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Dice 'Los primeros 120 días', una duración contada desde el inicio de la gestión.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: «Los primeros 120 días» delimita expresamente el período de ejecución de las actividades propuestas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Establece una duración concreta desde el inicio de la gestión al señalar que se realizará en "Los primeros
+          120 días".
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Programación financiera» describe una actividad, pero no señala cuánto costará la propuesta ni de
+          dónde saldrán los recursos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La cita no menciona costos ni fuentes de recursos para realizar la "auditoría de proyectos" y demás
+          tareas diagnósticas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Auditar proyectos y programar las finanzas municipales es responsabilidad del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «auditoría de proyectos, priorización territorial y programación financiera» corresponde a la planificación
+          y el control de la gestión municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Elaborar "líneas base, auditoría de proyectos, priorización territorial y programación financiera"
+          corresponde a la gestión administrativa interna del Municipio.
+- id: segundo-toledo-59d51386
+  tema: cultura
+  resumen: Desarrollar el programa Paute Destino con plan turístico, rutas, señalización, calendario anual y capacitación
+    de prestadores.
+  cita: Paute Destino Plan turístico, rutas, señalización, calendario anual y capacitación de prestadores.
+  pagina: 9
+  cita_verificada: true
+  contexto:
+  - texto: Rutas operativas y promoción permanente.
+    pagina: 9
+  - texto: Municipio, MINTUR, GAD parroquiales y privados.
+    pagina: 9
+  enfoques:
+  - cultura-atraer-atender-turistas
+  - cultura-rutas-espacios
+  - cultura-actividades-deporte
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Nombra 'plan turístico, rutas, señalización, calendario anual' sin decir cuántas rutas ni qué alcance.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Plan turístico, rutas, señalización, calendario anual y capacitación de prestadores» enumera acciones
+          sin cantidades ni cobertura definida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta solo enumera tipos de acciones como "Plan turístico, rutas, señalización, calendario anual
+          y capacitación de prestadores" sin especificar cantidades ni alcance verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Rutas operativas y promoción permanente'' no da fecha ni duración definida.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Calendario anual» y «promoción permanente» indican periodicidad o continuidad, no una fecha de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Las expresiones "calendario anual" y "promoción permanente" indican periodicidad o continuidad, pero
+          no fijan una fecha o plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo lista actores 'Municipio, MINTUR, GAD parroquiales y privados' sin monto ni fuente concreta.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, MINTUR, GAD parroquiales y privados» identifica actores, pero no asigna un monto ni una
+          fuente o mecanismo concreto de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto nombra actores como "Municipio, MINTUR, GAD parroquiales y privados", pero no indica cuánto
+          costará la propuesta ni con qué fuente específica se financiará.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El turismo es competencia municipal y se coordina con MINTUR y otros actores.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «Plan turístico» con «rutas, señalización» y «capacitación de prestadores» corresponde a las funciones
+          municipales de turismo y desarrollo económico local.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El fomento turístico local mediante "Plan turístico, rutas, señalización" está dentro de las competencias
+          del "Municipio" en coordinación con otros actores.
+- id: segundo-toledo-6b6840de
+  tema: empleo
+  resumen: Brindar asistencia articulada en empaque, calidad, transformación y acceso a mercados para fortalecer cadenas frutícolas
+    priorizadas.
+  cita: Agroindustria y valor agregado Asistencia articulada; empaque, calidad, transformación y acceso a mercados.
+  pagina: 9
+  cita_verificada: true
+  contexto:
+  - texto: Cadenas frutícolas priorizadas fortalecidas.
+    pagina: 9
+  - texto: MAG, Prefectura, academia, asociaciones y cooperación.
+    pagina: 9
+  enfoques:
+  - empleo-mejorar-produccion
+  - empleo-mercados-ventas
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Cadenas frutícolas priorizadas fortalecidas" usa un verbo genérico sin cantidad.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Cadenas frutícolas priorizadas fortalecidas» no cuantifica cadenas, beneficiarios ni resultados verificables
+          del fortalecimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Tanto 'Asistencia articulada' como 'Cadenas frutícolas priorizadas fortalecidas' expresan intenciones
+          generales sin precisar cuántos productores o cadenas se atenderán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «Asistencia articulada» para agroindustria no contiene fechas ni duración de ejecución.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto contienen referencias temporales sobre cuándo se ejecutará el apoyo en 'Agroindustria
+          y valor agregado'.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo lista actores ("MAG, Prefectura, academia...") sin decir quién paga qué ni montos.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La lista «MAG, Prefectura, academia, asociaciones y cooperación» identifica posibles actores, pero
+          no asigna una fuente financiera concreta ni un monto.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto enumera actores de articulación como 'MAG, Prefectura, academia, asociaciones y cooperación',
+          pero no indica montos ni fuentes de financiamiento específicas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El desarrollo económico local es competencia municipal y puede coordinar con MAG y Prefectura.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La asistencia para «empaque, calidad, transformación y acceso a mercados» puede realizarse mediante
+          las funciones municipales de desarrollo económico local y coordinación.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El fomento del desarrollo económico local mediante 'Asistencia articulada' en coordinación con otros
+          niveles de gobierno como 'MAG, Prefectura' está dentro de las funciones municipales.
+- id: segundo-toledo-8157e2a5
+  tema: empleo
+  resumen: Conformar un Sistema Cantonal de Desarrollo Productivo y Turístico con mesas sectoriales, diagnóstico de cadenas
+    y una agenda público-privada-académica.
+  cita: Sistema Cantonal de Desarrollo Productivo y Turístico Mesas sectoriales; diagnóstico de cadenas; agenda público-privadaacadémica.
+  pagina: 9
+  cita_verificada: true
+  contexto:
+  - texto: Eje 1. Paute productivo, emprendedor y turístico
+    pagina: 9
+  - texto: Sistema conformado y agenda anual activa.
+    pagina: 9
+  - texto: Presupuesto municipal, MAG, Prefectura, academia y cooperación.
+    pagina: 9
+  enfoques:
+  - empleo-alianzas-inversion
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Aunque dice "Sistema conformado y agenda anual activa", es un sistema sin cantidad de mesas ni alcance
+          medible.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Sistema conformado y agenda anual activa» describe un sistema y una agenda sin precisar cantidades
+          ni cobertura de sus resultados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombrar el 'Sistema Cantonal de Desarrollo Productivo y Turístico' y señalar 'Sistema conformado' solo
+          alude a la creación de una instancia e instrumentos sin precisar resultados cuantificables.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo "agenda anual", que es una periodicidad, sin fecha de cumplimiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Agenda anual activa» expresa periodicidad, pero no fija una fecha de conformación del sistema.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La referencia a una 'agenda anual activa' describe una periodicidad y no una fecha o plazo en que estará
+          cumplida la propuesta.
+    financiamiento:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'Nombra fuentes: "Presupuesto municipal, MAG, Prefectura, academia y cooperación".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto asigna a la propuesta fuentes institucionales identificadas al mencionar «MAG» y «Prefectura»
+          junto al presupuesto municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Mencionar de forma genérica 'Presupuesto municipal, MAG, Prefectura, academia y cooperación' no especifica
+          montos, partidas ni organismos de cooperación concretos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El desarrollo económico local y turístico es competencia municipal, coordinando con otros niveles.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «Sistema Cantonal de Desarrollo Productivo y Turístico» y las «mesas sectoriales» corresponden al
+          desarrollo económico local y al turismo.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Conformar un 'Sistema Cantonal de Desarrollo Productivo y Turístico' se enmarca en las competencias
+          municipales de desarrollo económico local y turismo en articulación con otras entidades.
+- id: segundo-toledo-226ca77d
+  tema: movilidad
+  resumen: Intervenir puntos críticos con señalización, cruces seguros, estacionamiento, rutas y educación vial.
+  cita: Movilidad y seguridad vial Señalización, cruces seguros, estacionamiento, rutas y educación vial.
+  pagina: 11
+  cita_verificada: true
+  contexto:
+  - texto: Puntos críticos intervenidos progresivamente.
+    pagina: 11
+  - texto: Municipio, entidad de tránsito y Policía Nacional.
+    pagina: 11
+  enfoques:
+  - movilidad-seguridad-accesibilidad
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo nombra tipos de acciones ('Señalización, cruces seguros, estacionamiento') y 'puntos críticos
+          intervenidos progresivamente' sin cantidad ni ubicación.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La enumeración «Señalización, cruces seguros, estacionamiento, rutas y educación vial» no cuantifica
+          resultados ni identifica lugares concretos de intervención.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta enumera acciones genéricas como "Señalización, cruces seguros, estacionamiento, rutas
+          y educación vial" y "Puntos críticos intervenidos" sin indicar cantidades ni ubicaciones concretas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Progresivamente'' es una referencia temporal vaga sin fecha ni duración.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La expresión «Puntos críticos intervenidos progresivamente» no establece una fecha ni una duración
+          para cumplir la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto solo señala que serán "intervenidos progresivamente", sin establecer una fecha o plazo definido
+          de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente de financiamiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La mención «Municipio, entidad de tránsito y Policía Nacional» identifica actores, pero no montos ni
+          mecanismos de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni el contexto mencionan costos, montos o fuentes de financiamiento para estas acciones.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Señalización, tránsito y espacio vial son competencias del Municipio, aunque coordine con la Policía
+          Nacional.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las actuaciones de «Señalización, cruces seguros, estacionamiento, rutas y educación vial» corresponden
+          a las funciones municipales de tránsito y movilidad.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La gestión de "Movilidad y seguridad vial" y señalización corresponde al "Municipio, entidad de tránsito"
+          en coordinación con la Policía Nacional.
+- id: segundo-toledo-44f28242
+  tema: movilidad
+  resumen: Ejecutar mantenimiento vial permanente con lastrado, bacheo, limpieza de cunetas, drenajes y estabilización preventiva
+    según cronograma público anual.
+  cita: Mantenimiento vial permanente Lastrado, bacheo, limpieza de cunetas, drenajes y estabilización preventiva.
+  pagina: 11
+  cita_verificada: true
+  contexto:
+  - texto: Cumplimiento anual del cronograma público.
+    pagina: 11
+  - texto: Municipio, Prefectura, GAD parroquiales y comunidad.
+    pagina: 11
+  enfoques:
+  - movilidad-mantener-vias
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Lista tareas de mantenimiento ("Lastrado, bacheo, limpieza de cunetas") sin cantidad de kilómetros
+          ni cobertura.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Lastrado, bacheo, limpieza de cunetas, drenajes y estabilización preventiva» enumera trabajos sin
+          indicar kilómetros, vías o cobertura definida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Describe labores de "Mantenimiento vial permanente Lastrado, bacheo, limpieza de cunetas" sin cuantificar
+          kilómetros, vías ni tramos específicos a intervenir.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Cumplimiento anual del cronograma público" es una periodicidad, no una fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Permanente» y «cumplimiento anual del cronograma público» expresan continuidad o periodicidad, no
+          una fecha concreta de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Las referencias a mantenimiento "permanente" y "Cumplimiento anual del cronograma público" indican
+          periodicidad y continuidad, no un plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente de recursos.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, Prefectura, GAD parroquiales y comunidad» enumera participantes sin precisar quién financia
+          las obras ni mediante qué recursos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo enumera actores como "Municipio, Prefectura, GAD parroquiales y comunidad" sin detallar montos,
+          rubros ni mecanismos específicos de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El mantenimiento vial cantonal lo puede ejecutar el Municipio coordinando con otros niveles.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «mantenimiento vial» puede ejecutarse dentro de las atribuciones municipales y mediante coordinación
+          con la «Prefectura» y los «GAD parroquiales».
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Ejecutar "Mantenimiento vial permanente" articulado entre "Municipio, Prefectura, GAD parroquiales"
+          es parte de las atribuciones municipales en vialidad.
+- id: segundo-toledo-583f5c71
+  tema: movilidad
+  resumen: Mejorar por fases corredores productivos y turísticos con intervenciones priorizadas por población, producción,
+    riesgo y turismo.
+  cita: Corredores productivos y turísticos Intervenciones priorizadas por población, producción, riesgo y turismo.
+  pagina: 11
+  cita_verificada: true
+  contexto:
+  - texto: Corredores estratégicos mejorados por fases.
+    pagina: 11
+  - texto: Convenios, crédito y cooperación.
+    pagina: 11
+  enfoques:
+  - movilidad-mantener-vias
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Corredores productivos y turísticos" priorizados no indican cuántos ni cuáles.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Corredores estratégicos mejorados por fases» no identifica cuáles corredores, su cantidad ni el alcance
+          de las intervenciones.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona de forma general "Corredores productivos y turísticos" e "Intervenciones priorizadas" sin
+          indicar cuántos corredores son ni dónde se ubican.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"mejorados por fases" no tiene fechas.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Por fases» no establece fechas ni duraciones para ejecutar las intervenciones.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto solo señala que serán mejorados "por fases", sin asignar fechas ni duración a dichas fases.
+    financiamiento:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El contexto menciona "Convenios, crédito y cooperación" como mecanismos de financiamiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Convenios, crédito y cooperación» no concreta una entidad financiadora, un convenio específico ni
+          un mecanismo suficientemente identificado.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto enuncia de manera genérica "Convenios, crédito y cooperación" sin especificar montos ni
+          identificar organismos o fuentes concretas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La vialidad y el desarrollo local en el cantón son competencias municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las intervenciones en «corredores productivos y turísticos» pueden realizarse mediante las funciones
+          municipales de vialidad urbana, movilidad y desarrollo turístico local.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Intervenir en "Corredores productivos y turísticos" dentro del cantón se enmarca en las funciones municipales
+          de desarrollo económico local, turismo y vialidad urbana.
+- id: segundo-toledo-5e80fe3b
+  tema: movilidad
+  resumen: Recuperará, adquirirá de forma priorizada y mantendrá la maquinaria municipal, con control público de su uso.
+  cita: Gestión de maquinaria Recuperación, adquisición priorizada, mantenimiento y control público de uso.
+  pagina: 11
+  cita_verificada: true
+  contexto:
+  - texto: Disponibilidad operativa mejorada.
+    pagina: 11
+  - texto: Presupuesto, crédito y convenios.
+    pagina: 11
+  enfoques:
+  - movilidad-planificar-gestionar
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Disponibilidad operativa mejorada'' no da cantidad de maquinaria ni resultado medible.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Recuperación, adquisición priorizada, mantenimiento» y «disponibilidad operativa mejorada» no fijan
+          cantidades de maquinaria ni niveles verificables de operatividad.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Mencionar "Recuperación, adquisición priorizada, mantenimiento" y "Disponibilidad operativa mejorada"
+          no define cuántas máquinas se adquirirán o recuperarán ni en qué porcentaje.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La «gestión de maquinaria» no establece fechas ni una duración para completar las intervenciones.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita sobre "Gestión de maquinaria" ni su contexto establecen una fecha o duración determinada
+          para cumplir la meta.
+    financiamiento:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El contexto indica 'Presupuesto, crédito y convenios' como mecanismos de financiamiento de esta fila.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto asigna a la propuesta «presupuesto, crédito y convenios», identificando el crédito como
+          mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto indica de forma genérica "Presupuesto, crédito y convenios" sin especificar montos, rubros
+          reasignados ni organismos concretos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La gestión de maquinaria municipal y la vialidad están en manos del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «recuperación, adquisición priorizada, mantenimiento y control público de uso» de maquinaria para
+          la gestión municipal está en manos del Municipio.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La "Gestión de maquinaria" para su "Recuperación, adquisición priorizada, mantenimiento y control público
+          de uso" está plenamente en manos de la administración municipal.
+- id: segundo-toledo-cd9a500e
+  tema: movilidad
+  resumen: Elaborar el Plan Vial Cantonal 2027–2031 con inventario georreferenciado, jerarquización, costos y programación
+    plurianual, aprobado en el primer año.
+  cita: Plan Vial Cantonal 2027–2031 Inventario georreferenciado, jerarquización, costos y programación plurianual.
+  pagina: 11
+  cita_verificada: true
+  contexto:
+  - texto: Eje 2. Paute conectado y territorialmente integrado
+    pagina: 11
+  - texto: Plan aprobado durante el primer año.
+    pagina: 11
+  - texto: Municipio, Prefectura y GAD parroquiales.
+    pagina: 11
+  enfoques:
+  - movilidad-planificar-gestionar
+  rubrica:
+    meta:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'Define un producto concreto: "Plan Vial Cantonal 2027–2031" con inventario georreferenciado, jerarquización
+          y costos.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Plan Vial Cantonal» e «Inventario georreferenciado, jerarquización, costos y programación plurianual»
+          describen un instrumento y sus componentes sin cuantificar resultados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo nombra un instrumento de planificación, el "Plan Vial Cantonal 2027–2031", sin establecer una
+          cantidad o cobertura medible de resultados ni una obra física.
+    plazo:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El contexto dice "Plan aprobado durante el primer año".
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto establece expresamente «Plan aprobado durante el primer año».
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El contexto precisa un plazo concreto al señalar "Plan aprobado durante el primer año.".
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo dice que el plan incluirá costos, pero no indica monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La mención de «costos» como contenido del plan y de «Municipio, Prefectura y GAD parroquiales» no especifica
+          un monto ni un mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque menciona al "Municipio, Prefectura y GAD parroquiales", no especifica ningún monto ni fuente
+          de financiamiento para elaborar el "Plan Vial Cantonal 2027–2031".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La vialidad cantonal es municipal, aunque se coordine con Prefectura y GAD parroquiales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «Plan Vial Cantonal», coordinado entre «Municipio, Prefectura y GAD parroquiales», corresponde a
+          la planificación territorial y vial municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Elaborar el "Plan Vial Cantonal 2027–2031" en articulación con "Municipio, Prefectura y GAD parroquiales"
+          está dentro de las funciones municipales de planificación vial.
+- id: segundo-toledo-183b8af2
+  tema: agua-servicios
+  resumen: Ejecutar por fases proyectos de alcantarillado, soluciones descentralizadas y tratamiento de aguas residuales.
+  cita: Saneamiento y descontaminación Alcantarillado, soluciones descentralizadas y tratamiento de aguas residuales.
+  pagina: 12
+  cita_verificada: true
+  contexto:
+  - texto: Proyectos prioritarios ejecutados por fases.
+    pagina: 12
+  - texto: Municipio, BDE, cooperación y convenios.
+    pagina: 12
+  enfoques:
+  - agua-servicios-ampliar-saneamiento
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Alcantarillado, soluciones descentralizadas y tratamiento de aguas residuales" no dice cuánto ni
+          dónde.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La enumeración «Alcantarillado, soluciones descentralizadas y tratamiento de aguas residuales» no especifica
+          cantidades, cobertura ni obras únicas localizadas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Enuncia únicamente tipos de intervención como "Alcantarillado, soluciones descentralizadas y tratamiento
+          de aguas residuales" sin precisar obras únicas, ubicaciones ni cantidades.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Ejecutados por fases" no tiene fechas ni duración.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El contexto «Proyectos prioritarios ejecutados por fases» no asigna fechas ni duración a las fases.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto menciona "Proyectos prioritarios ejecutados por fases", pero no asigna fechas ni duración
+          a dichas fases.
+    financiamiento:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'El contexto nombra fuentes: "Municipio, BDE, cooperación y convenios".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto «Municipio, BDE, cooperación y convenios» identifica al BDE como una fuente específica
+          de financiamiento para la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto lista de forma agrupada "Municipio, BDE, cooperación y convenios" sin monto ni asignación
+          específica para una obra concreta.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Alcantarillado y tratamiento de aguas residuales son competencia municipal exclusiva.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «Alcantarillado» y el «tratamiento de aguas residuales» son servicios de competencia municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La prestación de servicios públicos de "Alcantarillado, soluciones descentralizadas y tratamiento de
+          aguas residuales" es competencia exclusiva municipal.
+- id: segundo-toledo-3838419f
+  tema: agua-servicios
+  resumen: Ampliar y repotenciará sistemas de agua en comunidades, con control de calidad y fortalecimiento operativo.
+  cita: Agua segura para comunidades Ampliación, repotenciación, control de calidad y fortalecimiento operativo.
+  pagina: 12
+  cita_verificada: true
+  contexto:
+  - texto: Cobertura y continuidad mejoradas según línea base.
+    pagina: 12
+  - texto: Municipio, BDE, GAD parroquiales y juntas.
+    pagina: 12
+  enfoques:
+  - agua-servicios-mejorar-agua-potable
+  - agua-servicios-proteger-fuentes-calidad
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Cobertura y continuidad mejoradas según línea base" no da cifra ni alcance concreto.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La «cobertura y continuidad mejoradas según línea base» no establece cuánto aumentarán estos indicadores
+          ni identifica una obra física única.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Plantea acciones generales de "Ampliación, repotenciación, control de calidad" con "Cobertura y continuidad
+          mejoradas según línea base", sin indicar porcentajes, cantidades ni obras ubicadas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta «Agua segura para comunidades» no contiene una fecha o etapa con duración definida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto establecen un año, fecha o plazo para lograr las mejoras.
+    financiamiento:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'El contexto nombra fuentes: "Municipio, BDE, GAD parroquiales y juntas".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La lista «Municipio, BDE, GAD parroquiales y juntas» no especifica que alguna entidad financiará la
+          propuesta ni identifica un crédito o aporte.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto solo lista actores como "Municipio, BDE, GAD parroquiales y juntas" sin especificar un
+          monto, crédito ni mecanismo concreto de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El agua potable es competencia municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «ampliación, repotenciación, control de calidad y fortalecimiento operativo» del servicio de agua
+          corresponde a competencias municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Proveer "Agua segura para comunidades" mediante ampliación y control de calidad del servicio es una
+          competencia exclusiva municipal.
+- id: segundo-toledo-390e96f4
+  tema: agua-servicios
+  resumen: Elaborar un Plan Maestro de Agua y Saneamiento con diagnóstico de sistemas, cartera priorizada, estudios y financiamiento
+    durante el primer año.
+  cita: Plan Maestro de Agua y Saneamiento Diagnóstico de sistemas; cartera priorizada; estudios y financiamiento.
+  pagina: 12
+  cita_verificada: true
+  contexto:
+  - texto: Eje 3. Paute con agua, saneamiento y ambiente protegido
+    pagina: 12
+  - texto: Plan y banco de proyectos durante el primer año.
+    pagina: 12
+  - texto: Municipio, BDE, juntas de agua y cooperación.
+    pagina: 12
+  enfoques:
+  - agua-servicios-fortalecer-gestion
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Un "Plan Maestro de Agua y Saneamiento" con "cartera priorizada" no indica cuánto ni dónde, solo nombra
+          un tipo de plan.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El «Plan Maestro de Agua y Saneamiento» y su «cartera priorizada» nombran instrumentos sin cuantificar
+          resultados ni precisar obras concretas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta solo nombra instrumentos de planificación como el 'Plan Maestro de Agua y Saneamiento'
+          y un 'banco de proyectos', sin especificar cantidades ni obras físicas concretas.
+    plazo:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El contexto dice "Plan y banco de proyectos durante el primer año".
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto asigna al producto un plazo específico mediante «Plan y banco de proyectos durante el primer
+          año».
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El contexto define una duración precisa desde el inicio de la gestión al indicar que se realizará el
+          'Plan y banco de proyectos durante el primer año'.
+    financiamiento:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'El contexto lista fuentes: "Municipio, BDE, juntas de agua y cooperación".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto particular menciona al «BDE», una entidad financiera identificable, entre las fuentes vinculadas
+          al plan y su financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque el contexto lista actores como 'Municipio, BDE, juntas de agua y cooperación', no precisa un
+          monto ni asigna una fuente o mecanismo concreto para financiar este plan.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Agua potable y saneamiento son competencias exclusivas municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La planificación de «Agua y Saneamiento», incluidos diagnósticos y estudios, corresponde a las competencias
+          municipales de servicios básicos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La planificación de los sistemas de 'agua, saneamiento y ambiente' corresponde a las competencias exclusivas
+          del gobierno municipal.
+- id: segundo-toledo-7cabec8d
+  tema: ambiente
+  resumen: Implementar el programa Paute recicla con optimización de rutas, separación en fuente, reciclaje y aprovechamiento
+    orgánico en cabecera y parroquias.
+  cita: Paute recicla Optimización de rutas, separación en fuente, reciclaje y aprovechamiento orgánico.
+  pagina: 12
+  cita_verificada: true
+  contexto:
+  - texto: Sistema progresivo en cabecera y parroquias.
+    pagina: 12
+  - texto: Tasas, presupuesto, recicladores y cooperación.
+    pagina: 12
+  enfoques:
+  - ambiente-basura-y-reciclaje
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Sistema progresivo en cabecera y parroquias" no dice cuánto se reciclará ni qué cobertura.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Optimización de rutas, separación en fuente, reciclaje y aprovechamiento orgánico» y «sistema progresivo
+          en cabecera y parroquias» no establecen cantidades ni una cobertura definida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra acciones generales de "Optimización de rutas, separación en fuente, reciclaje" mediante un "Sistema
+          progresivo en cabecera y parroquias" sin metas numéricas ni porcentajes verificables.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Progresivo" es vago y no hay fecha.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Sistema progresivo» no indica una fecha, un año ni una duración de implementación.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Describir la implementación como un "Sistema progresivo" es una referencia temporal vaga que no fija
+          fecha ni año de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'El contexto identifica fuentes: "Tasas, presupuesto, recicladores y cooperación".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Tasas, presupuesto, recicladores y cooperación» no identifica una tasa específica, una partida presupuestaria,
+          una cooperación nombrada ni un monto.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La enumeración genérica "Tasas, presupuesto, recicladores y cooperación" no precisa montos, rubros
+          específicos, tasas concretas ni organismos de cooperación nombrados.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La gestión de desechos y el reciclaje son competencia exclusiva municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «separación en fuente, reciclaje y aprovechamiento orgánico» corresponde a la competencia municipal
+          de gestión de desechos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La gestión de residuos mediante "Optimización de rutas, separación en fuente, reciclaje y aprovechamiento
+          orgánico" es competencia exclusiva municipal.
+- id: segundo-toledo-b6a37dfa
+  tema: riesgos
+  resumen: Intervenir anualmente áreas prioritarias con protección de fuentes, reforestación, manejo de quebradas, educación
+    y prevención de riesgos.
+  cita: Agua, bosques y resiliencia Protección de fuentes, reforestación, quebradas, educación y prevención de riesgos.
+  pagina: 12
+  cita_verificada: true
+  contexto:
+  - texto: Áreas prioritarias intervenidas anualmente.
+    pagina: 12
+  - texto: MAATE, Prefectura, GAD parroquiales y comunidad.
+    pagina: 12
+  enfoques:
+  - riesgos-proteger-zonas-vulnerables
+  - riesgos-preparar-a-la-comunidad
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Áreas prioritarias intervenidas anualmente" no indica cuántas ni cuáles áreas.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Áreas prioritarias intervenidas anualmente» no cuantifica las áreas ni identifica una intervención
+          física única con ubicación o alcance definido.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Enumera ámbitos generales de acción ('Protección de fuentes, reforestación, quebradas') y 'Áreas prioritarias
+          intervenidas' sin cuantificar ni ubicar cuáles son.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo hay periodicidad ("anualmente"), que no cuenta como plazo.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Anualmente» indica periodicidad, pero no una fecha de cumplimiento de las intervenciones.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La palabra 'anualmente' indica una periodicidad y no una fecha o plazo en que estará cumplida la propuesta.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No se menciona monto ni fuente; solo se listan actores.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La lista «MAATE, Prefectura, GAD parroquiales y comunidad» identifica actores, pero no les asigna aportes
+          ni un mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo lista actores ('MAATE, Prefectura, GAD parroquiales y comunidad') sin mencionar montos ni mecanismos
+          concretos de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Protección de fuentes, reforestación y prevención de riesgos son funciones municipales, aunque se coordine
+          con MAATE y Prefectura.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «Protección de fuentes, reforestación, quebradas, educación y prevención de riesgos» comprende funciones
+          municipales ambientales y de gestión de riesgos que pueden ejercerse coordinadamente.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La protección ambiental, el manejo de 'quebradas' y la 'prevención de riesgos' son funciones municipales
+          que pueden coordinarse con 'MAATE, Prefectura, GAD parroquiales'.
+- id: segundo-toledo-191f8a5d
+  tema: seguridad
+  resumen: Ejecutar el programa Paute seguro y comunitario con iluminación de espacios municipales, videovigilancia, redes
+    y recuperación de puntos críticos.
+  cita: Paute seguro y comunitario Iluminación de espacios municipales, videovigilancia viable, redes y recuperación de puntos
+    críticos.
+  pagina: 13
+  cita_verificada: true
+  contexto:
+  - texto: Eje 4. Paute seguro, inclusivo y con desarrollo humano
+    pagina: 13
+  - texto: Plan preventivo cantonal y acciones anuales.
+    pagina: 13
+  - texto: Municipio, Policía, ECU 911, Bomberos y comunidad.
+    pagina: 13
+  enfoques:
+  - seguridad-vigilancia-e-iluminacion
+  - seguridad-comunidad-y-convivencia
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Iluminación de espacios municipales, videovigilancia viable'' no indica cantidades ni cobertura.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Iluminación de espacios municipales, videovigilancia viable, redes y recuperación de puntos críticos»
+          no especifica cantidades ni lugares concretos de intervención.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona intervenciones generales como "Iluminación de espacios municipales, videovigilancia viable,
+          redes y recuperación de puntos críticos" sin cuantificar luminarias, cámaras ni lugares específicos.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Acciones anuales'' es periodicidad, sin fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Plan preventivo cantonal y acciones anuales» expresa periodicidad, pero no establece cuándo estará
+          cumplida la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto habla de "acciones anuales", lo cual describe una periodicidad y no cuándo estará cumplida
+          la propuesta.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo menciona actores 'Municipio, Policía, ECU 911, Bomberos y comunidad' sin monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, Policía, ECU 911, Bomberos y comunidad» enumera participantes sin precisar costos ni fuentes
+          de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto mencionan un monto, rubro presupuestario o fuente de financiamiento para
+          ejecutar las acciones.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Iluminación de espacios municipales y videovigilancia con ECU 911 son acciones que el Municipio puede
+          ejecutar.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «iluminación de espacios municipales», la «videovigilancia» y la «recuperación de puntos críticos»
+          son actuaciones municipales de prevención y gestión del espacio público.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La "Iluminación de espacios municipales, videovigilancia viable" y la recuperación de espacios públicos
+          son funciones que el "Municipio" puede ejecutar en coordinación con la Policía y el ECU 911.
+- id: segundo-toledo-22b47121
+  tema: inclusion
+  resumen: Fortalecer el Sistema Cantonal de Protección Integral con rutas de atención y programas para niñez, mujeres, adultos
+    mayores y personas con discapacidad.
+  cita: Rutas de atención y programas para niñez, mujeres, mayores y discapacidad.
+  pagina: 13
+  cita_verificada: true
+  contexto:
+  - texto: Sistema Cantonal de Protección Integral
+    pagina: 13
+  - texto: Cobertura territorial ampliada.
+    pagina: 13
+  - texto: Consejo/Junta de Protección, MIES, MSP y justicia.
+    pagina: 13
+  enfoques:
+  - inclusion-proteccion-de-derechos
+  - inclusion-organizacion-de-programas-sociales
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Rutas de atención y programas" y "Cobertura territorial ampliada" no dicen cuánto ni dónde.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Las «Rutas de atención y programas» y la «Cobertura territorial ampliada» no establecen cantidades
+          ni una cobertura determinada.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Anuncia "Rutas de atención y programas" con "Cobertura territorial ampliada", pero sin indicar cuántos
+          programas, beneficiarios o territorios abarcará.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «Rutas de atención y programas para niñez, mujeres, mayores y discapacidad» no contiene
+          una referencia temporal de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No existe ninguna fecha, año o etapa temporal asociada a la implementación de las "Rutas de atención
+          y programas".
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La lista «Consejo/Junta de Protección, MIES, MSP y justicia» identifica actores, pero no asigna recursos
+          ni una fuente de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto nombra entidades como "Consejo/Junta de Protección, MIES, MSP y justicia", pero no menciona
+          costos ni fuentes de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El Sistema Cantonal de Protección Integral y las juntas de protección de derechos son competencia municipal,
+          aunque coordine con MIES y MSP.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las «Rutas de atención y programas» dentro del «Sistema Cantonal de Protección Integral» corresponden
+          a funciones municipales de inclusión y protección de derechos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Articular el "Sistema Cantonal de Protección Integral" y su "Consejo/Junta de Protección" en coordinación
+          con carteras de Estado es competencia municipal.
+- id: segundo-toledo-946c317e
+  tema: cultura
+  resumen: Mantener una agenda permanente de escuelas, talleres, festivales y ligas culturales y deportivas en cabecera y
+    parroquias.
+  cita: Cultura y deporte en territorio Escuelas, talleres, festivales, ligas y uso positivo del tiempo libre.
+  pagina: 13
+  cita_verificada: true
+  contexto:
+  - texto: Agenda permanente en cabecera y parroquias.
+    pagina: 13
+  - texto: Municipio, GAD parroquiales, organizaciones y auspicios.
+    pagina: 13
+  enfoques:
+  - cultura-actividades-deporte
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Escuelas, talleres, festivales, ligas" y "agenda permanente" no indican cuántos ni a cuántos llegan.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Escuelas, talleres, festivales, ligas» y una «agenda permanente en cabecera y parroquias» no precisan
+          cantidades ni cobertura medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta enumera tipos de actividades como 'Escuelas, talleres, festivales, ligas' con presencia
+          'en cabecera y parroquias', pero no define cuántas se realizarán ni su alcance verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Agenda permanente" no da fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Agenda permanente» no establece una fecha o un plazo de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La frase 'Agenda permanente' no constituye una fecha ni un plazo verificable de cumplimiento dentro
+          de la gestión.
+    financiamiento:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'Indica fuentes: "Municipio, GAD parroquiales, organizaciones y auspicios".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto de la propuesta menciona «auspicios» como mecanismo identificable de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Citar de manera general a 'Municipio, GAD parroquiales, organizaciones y auspicios' no precisa montos
+          ni mecanismos específicos de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Cultura y deporte son competencias municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: «Cultura y deporte en territorio» mediante «escuelas, talleres, festivales, ligas» corresponde a funciones
+          municipales de promoción cultural y deportiva.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Impulsar actividades de 'Cultura y deporte en territorio' forma parte directa de las competencias municipales
+          en materia cultural, deportiva y recreativa.
+- id: segundo-toledo-98d8d2f3
+  tema: ambiente
+  resumen: Implementar un programa cantonal de bienestar animal con censo, esterilización, vacunación, adopción y educación.
+  cita: Bienestar animal Censo/diagnóstico, esterilización, vacunación, adopción y educación.
+  pagina: 13
+  cita_verificada: true
+  contexto:
+  - texto: Programa cantonal implementado.
+    pagina: 13
+  - texto: Municipio, clínicas, universidades y organizaciones.
+    pagina: 13
+  enfoques:
+  - ambiente-cuidado-animal
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Programa cantonal implementado'' con censo, esterilización y vacunación no dice cuántos animales
+          ni cuánto se hará.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Programa cantonal implementado» y las acciones de «esterilización, vacunación, adopción y educación»
+          no establecen cantidades ni una cobertura medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Describe acciones generales de "Censo/diagnóstico, esterilización, vacunación, adopción y educación"
+          y un "Programa cantonal implementado", sin indicar metas numéricas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Programa cantonal implementado» no indica cuándo deberá estar implementado.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se especifica ninguna fecha ni plazo para tener el "Programa cantonal implementado".
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Municipio, clínicas, universidades y organizaciones'' nombra actores sin monto ni mecanismo de financiamiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, clínicas, universidades y organizaciones» identifica posibles participantes, pero no asigna
+          aportes ni especifica una fuente o mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo enlista actores genéricos como "Municipio, clínicas, universidades y organizaciones" sin detallar
+          aportes financieros, convenios específicos ni montos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El Municipio puede ejecutar programas de bienestar animal y salud pública local.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las acciones de «Bienestar animal» mediante censo, esterilización, vacunación y adopción corresponden
+          al ámbito municipal de manejo de fauna urbana.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El manejo de la fauna urbana y el "Bienestar animal" mediante campañas de esterilización y vacunación
+          es competencia municipal.
+- id: segundo-toledo-c0815b61
+  tema: inclusion
+  resumen: Realizar jornadas periódicas de salud preventiva con brigadas, nutrición, salud mental y actividad física en zonas
+    priorizadas, en coordinación con el MSP.
+  cita: Salud preventiva y bienestar Brigadas articuladas, nutrición, salud mental, actividad física y prevención.
+  pagina: 13
+  cita_verificada: true
+  contexto:
+  - texto: Jornadas periódicas en zonas priorizadas.
+    pagina: 13
+  - texto: MSP, academia, organizaciones y Municipio.
+    pagina: 13
+  enfoques:
+  - inclusion-atencion-y-cuidados
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Jornadas periódicas en zonas priorizadas" no dice cuántas jornadas ni a cuántas personas llegarán.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Brigadas articuladas» y «jornadas periódicas en zonas priorizadas» no precisan cuántas jornadas se
+          realizarán ni a cuántas personas o zonas llegarán.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo enuncia tipos de actividades como "Brigadas articuladas" y "Jornadas periódicas en zonas priorizadas"
+          sin cuantificar cuántas jornadas se harán ni a cuántas personas llegarán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Periódicas" es una periodicidad, no un plazo de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Jornadas periódicas» expresa una recurrencia sin fecha ni plazo de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La frase "Jornadas periódicas" expresa una frecuencia indeterminada y no define cuándo estará cumplida
+          la propuesta.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo lista actores ("MSP, academia, organizaciones y Municipio") sin monto ni fuente de dinero.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «MSP, academia, organizaciones y Municipio» enumera actores, pero no les asigna aportes ni identifica
+          un mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque nombra actores como "MSP, academia, organizaciones y Municipio", no especifica ningún monto
+          ni fuente concreta de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Son brigadas de prevención articuladas con el MSP que el Municipio puede ejecutar con sus servicios.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las acciones de «salud preventiva», «nutrición, salud mental, actividad física y prevención» pueden
+          prestarse como servicios municipales complementarios articulados con el «MSP».
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Realizar "Brigadas articuladas" de "Salud preventiva y bienestar" en coordinación con el "MSP" está
+          dentro de las facultades municipales en salud preventiva e inclusión.
+- id: segundo-toledo-3dbdd3fa
+  tema: espacio-publico
+  resumen: Aprobar un Plan Integral de Regeneración Urbana y Parroquial con cartera por fases, diseños, costos, participación
+    y mantenimiento.
+  cita: Plan Integral de Regeneración Urbana y Parroquial Cartera por fases con diseños, costos, participación y mantenimiento.
+  pagina: 14
+  cita_verificada: true
+  contexto:
+  - texto: Eje 5. Paute ordenado, accesible y con espacios públicos dignos
+    pagina: 14
+  - texto: Plan aprobado y proyectos prioritarios iniciados.
+    pagina: 14
+  - texto: Municipio, crédito, convenios y privados.
+    pagina: 14
+  enfoques:
+  - espacio-publico-renovar-espacios
+  - espacio-publico-planificar-mantener
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo nombra un 'Plan Integral de Regeneración Urbana y Parroquial' con 'cartera por fases', sin decir
+          cuánto ni dónde.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Plan aprobado y proyectos prioritarios iniciados» no cuantifica las intervenciones ni identifica una
+          obra física única con ubicación o alcance.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo nombra un "Plan Integral de Regeneración Urbana y Parroquial" e indica "Plan aprobado y proyectos
+          prioritarios iniciados", sin precisar cuántos proyectos, de qué alcance ni dónde se ejecutarán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Plan aprobado y proyectos prioritarios iniciados'' no indica fecha, año ni duración.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La expresión «cartera por fases» no asigna fechas ni duración a las fases.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni el contexto mencionan fechas, años o una duración definida para aprobar el plan o ejecutar
+          las fases.
+    financiamiento:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El contexto indica 'Municipio, crédito, convenios y privados' como fuentes de financiamiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, crédito, convenios y privados» enumera posibilidades genéricas sin precisar un monto, una
+          fuente concreta o un mecanismo de financiamiento identificable.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona de forma genérica "Municipio, crédito, convenios y privados", sin especificar montos, rubros
+          presupuestarios ni organismos concretos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La regeneración urbana y el espacio público son competencia municipal según el COOTAD.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «Plan Integral de Regeneración Urbana y Parroquial» corresponde a las funciones municipales de ordenamiento
+          territorial e intervención del espacio público.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La planificación del espacio público y la "Regeneración Urbana y Parroquial" son competencias exclusivas
+          del gobierno municipal.
+- id: segundo-toledo-5e60a3a1
+  tema: espacio-publico
+  resumen: Recuperar parques y plazas con mobiliario, juegos inclusivos, arborización y agenda de uso.
+  cita: Parques y plazas vivas Recuperación, mobiliario, juegos inclusivos, arborización y agenda de uso.
+  pagina: 14
+  cita_verificada: true
+  contexto:
+  - texto: Espacios priorizados recuperados y mantenidos.
+    pagina: 14
+  - texto: Presupuesto, cogestión y auspicios.
+    pagina: 14
+  enfoques:
+  - espacio-publico-renovar-espacios
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Espacios priorizados recuperados" no dice cuántos parques ni cuáles.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Espacios priorizados recuperados y mantenidos» no identifica cuáles son ni cuántos parques o plazas
+          se intervendrán.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Indicar 'Espacios priorizados recuperados y mantenidos' junto con acciones de 'Recuperación, mobiliario,
+          juegos inclusivos, arborización' no especifica cuántos ni cuáles parques y plazas serán intervenidos.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Recuperados y mantenidos» describe el resultado esperado sin establecer cuándo se alcanzará.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta carece de cualquier año, fecha o duración para recuperar dichos espacios.
+    financiamiento:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Menciona "Presupuesto, cogestión y auspicios" como mecanismo de financiamiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto «Presupuesto, cogestión y auspicios» incluye los auspicios como mecanismo identificable
+          de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aludir genéricamente a 'Presupuesto, cogestión y auspicios' no identifica montos, rubros presupuestarios
+          ni alianzas concretas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Parques y plazas son espacio público municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «recuperación, mobiliario, juegos inclusivos, arborización» de «parques y plazas» corresponde a
+          la gestión municipal del espacio público.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La intervención y mantenimiento de 'Parques y plazas vivas' es una competencia exclusiva municipal
+          sobre el espacio público.
+- id: segundo-toledo-701c74a5
+  tema: movilidad
+  resumen: Rehabilitar calzadas, drenajes, aceras, rampas y cruces accesibles mediante intervenciones anuales priorizadas.
+  cita: Calles y aceras para todos Rehabilitación de calzadas, drenajes, aceras, rampas y cruces accesibles.
+  pagina: 14
+  cita_verificada: true
+  contexto:
+  - texto: Intervenciones anuales según priorización.
+    pagina: 14
+  - texto: Presupuesto, BDE y convenios.
+    pagina: 14
+  enfoques:
+  - movilidad-mantener-vias
+  - movilidad-seguridad-accesibilidad
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Dice 'rehabilitación de calzadas, drenajes, aceras, rampas y cruces' sin cantidad ni ubicación.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Rehabilitación de calzadas, drenajes, aceras, rampas y cruces accesibles» no precisa cantidades ni
+          identifica obras con ubicación o alcance definido.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Plantea la "Rehabilitación de calzadas, drenajes, aceras, rampas y cruces accesibles" de forma genérica,
+          sin especificar cantidades, kilómetros ni ubicaciones concretas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Intervenciones anuales'' es una periodicidad, no indica cuándo estará cumplida.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Intervenciones anuales según priorización» establece una periodicidad, no una fecha de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La frase "Intervenciones anuales según priorización" indica una periodicidad y no una fecha o plazo
+          de cumplimiento verificable.
+    financiamiento:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'Indica la fuente: ''Presupuesto, BDE y convenios''.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: «Presupuesto, BDE y convenios» identifica al BDE como una fuente de financiamiento para las intervenciones.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El contexto identifica para esta propuesta una entidad financiera específica al señalar "Presupuesto,
+          BDE y convenios" como fuentes de recursos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Vías urbanas, aceras y drenajes son competencia municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La rehabilitación de «calzadas, drenajes, aceras, rampas y cruces accesibles» corresponde a las competencias
+          municipales de vialidad urbana, drenaje y espacio público.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La intervención y mantenimiento vial de "calzadas, drenajes, aceras, rampas y cruces accesibles" es
+          una competencia exclusiva municipal sobre vialidad urbana y espacio público.
+- id: segundo-toledo-f0703d29
+  tema: vivienda
+  resumen: Aplicar el PDOT/PUGS, actualizará el catastro y reforzará el control para prevenir la ocupación en zonas de riesgo.
+  cita: Ordenamiento y gestión del suelo Aplicación PDOT/PUGS, catastro, control y prevención de ocupación en riesgo.
+  pagina: 14
+  cita_verificada: true
+  contexto:
+  - texto: Procesos actualizados y control territorial fortalecido.
+    pagina: 14
+  - texto: Municipio, catastros, gestión de riesgos y cooperación.
+    pagina: 14
+  enfoques:
+  - vivienda-planificar-el-territorio
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo menciona "Aplicación PDOT/PUGS, catastro, control y prevención" sin cantidad ni alcance verificable.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La «Aplicación PDOT/PUGS, catastro, control y prevención de ocupación en riesgo» no establece cantidades
+          ni un resultado delimitado y medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona resultados genéricos como "Procesos actualizados y control territorial fortalecido" sin especificar
+          cantidades, porcentajes ni obras físicas únicas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal en la cita ni en el contexto.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La expresión «Procesos actualizados y control territorial fortalecido» no indica una fecha ni una duración
+          de ejecución.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita sobre "Ordenamiento y gestión del suelo" ni su contexto incluyen fechas, años o duraciones
+          para su cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente; solo "Municipio, catastros, gestión de riesgos y cooperación" de forma
+          genérica.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La enumeración «Municipio, catastros, gestión de riesgos y cooperación» no identifica un monto ni una
+          fuente o mecanismo concreto de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La referencia a "Municipio, catastros, gestión de riesgos y cooperación" solo enlista actores o áreas
+          de forma general sin indicar montos ni fuentes de financiamiento específicas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El uso y control del suelo, catastro y gestión de riesgos son competencias municipales (COOTAD art.
+          55).
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «Aplicación PDOT/PUGS, catastro, control y prevención de ocupación en riesgo» corresponde a las
+          competencias municipales de ordenamiento territorial, catastro y gestión de riesgos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El "Ordenamiento y gestión del suelo Aplicación PDOT/PUGS, catastro, control y prevención de ocupación
+          en riesgo" son competencias exclusivas de los gobiernos municipales.
+- id: segundo-toledo-f936e443
+  tema: espacio-publico
+  resumen: Revitalizar por fases mercados, fachadas, señalética, corredores comerciales y bienes patrimoniales.
+  cita: Revitalización comercial y patrimonial Mercados, fachadas, señalética, corredores y puesta en valor patrimonial.
+  pagina: 14
+  cita_verificada: true
+  contexto:
+  - texto: Sectores priorizados revitalizados por fases.
+    pagina: 14
+  - texto: Municipio, INPC, comerciantes y propietarios.
+    pagina: 14
+  enfoques:
+  - espacio-publico-renovar-espacios
+  - espacio-publico-mejorar-mercados
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Mercados, fachadas, señalética, corredores" sin cantidades ni ubicaciones específicas, y "sectores
+          priorizados" no se concreta.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mercados, fachadas, señalética, corredores» y «sectores priorizados» no identifican cantidades ni
+          una obra única con ubicación o alcance definido.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Habla de "Revitalización comercial y patrimonial" en "Sectores priorizados" sin indicar cuántos sectores,
+          mercados o fachadas se intervendrán ni cuáles son.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"revitalizados por fases" no tiene fechas ni duración.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Sectores priorizados revitalizados por fases» no asigna fechas ni duración a esas fases.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona que los sectores serán "revitalizados por fases", pero no asigna fechas ni duración a ninguna
+          de ellas.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Municipio, INPC, comerciantes y propietarios» identifica actores, pero no asigna aportes ni establece
+          un mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque enumera actores como "Municipio, INPC, comerciantes y propietarios", no especifica montos ni
+          mecanismos concretos de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Mercados, espacio público y patrimonio son competencias municipales, con coordinación con el INPC.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «revitalización comercial y patrimonial» de mercados y espacios urbanos corresponde a funciones
+          municipales de mercados, patrimonio y desarrollo económico local.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La intervención en "Mercados, fachadas, señalética, corredores y puesta en valor patrimonial" en coordinación
+          con el "INPC" es competencia municipal.
+- id: segundo-toledo-33f8248c
+  tema: transparencia
+  resumen: Implementar Paute Digital con trámites priorizados en línea, expediente electrónico, datos y atención multicanal.
+  cita: Paute Digital Trámites priorizados en línea, expediente electrónico, datos y atención multicanal.
+  pagina: 15
+  cita_verificada: true
+  contexto:
+  - texto: Plan digital e implementación progresiva.
+    pagina: 15
+  - texto: Presupuesto, cooperación y proveedores.
+    pagina: 15
+  enfoques:
+  - transparencia-modernizacion-municipal
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Trámites priorizados en línea'' no dice cuántos ni cuáles.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Trámites priorizados en línea, expediente electrónico, datos y atención multicanal» enumera servicios
+          y herramientas sin indicar cuántos trámites ni qué cobertura se alcanzará.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra el programa "Paute Digital" y servicios como "Trámites priorizados en línea, expediente electrónico"
+          sin especificar cuántos trámites o qué cobertura se alcanzará.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Implementación progresiva'' es vago, sin fechas.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La expresión «Plan digital e implementación progresiva» no fija una fecha ni una duración de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo menciona una "implementación progresiva", lo cual es vago y no establece una fecha de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Presupuesto, cooperación y proveedores'' es genérico sin monto ni fuente nombrada.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Presupuesto, cooperación y proveedores» no identifica un monto, un rubro presupuestario concreto,
+          una cooperación nombrada ni un mecanismo específico de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona de forma genérica "Presupuesto, cooperación y proveedores" sin detallar montos, rubros específicos
+          ni organismos concretos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Los trámites municipales y la atención digital son competencia del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «Trámites priorizados en línea», el «expediente electrónico» y la «atención multicanal» corresponden
+          a la organización y prestación de servicios administrativos municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Modernizar la gestión administrativa mediante "Trámites priorizados en línea, expediente electrónico,
+          datos y atención multicanal" depende directamente del Municipio.
+- id: segundo-toledo-4a9d39af
+  tema: transparencia
+  resumen: Aplicar un presupuesto participativo anual con criterios técnicos, deliberación territorial y publicación de asignaciones.
+  cita: Presupuesto participativo y equidad Criterios técnicos, deliberación territorial y publicación de asignaciones.
+  pagina: 15
+  cita_verificada: true
+  contexto:
+  - texto: Ciclo anual transparente.
+    pagina: 15
+  - texto: Presupuesto y corresponsabilidad.
+    pagina: 15
+  enfoques:
+  - transparencia-participacion-ciudadana
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo menciona "Criterios técnicos, deliberación territorial y publicación de asignaciones" sin cantidad
+          ni resultado verificable.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Criterios técnicos, deliberación territorial y publicación de asignaciones» no establece una cantidad
+          ni una cobertura verificable.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta menciona de forma general "Presupuesto participativo y equidad Criterios técnicos, deliberación
+          territorial y publicación de asignaciones" sin especificar una cantidad o resultado medible.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Ciclo anual transparente" es una periodicidad, no una fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Ciclo anual transparente» indica periodicidad, no una fecha de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto solo menciona una periodicidad mediante "Ciclo anual transparente", lo cual no constituye
+          una fecha límite o plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente; "Presupuesto y corresponsabilidad" es genérico.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Presupuesto y corresponsabilidad» no identifica un monto ni una fuente específica para ejecutar la
+          propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no indica ningún monto ni fuente de financiamiento para llevar a cabo la propuesta.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El presupuesto participativo y la transparencia son funciones propias del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «presupuesto participativo» y la «publicación de asignaciones» corresponden a la participación ciudadana
+          y la transparencia municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La elaboración de un "Presupuesto participativo" y la "publicación de asignaciones" son competencias
+          exclusivas de participación ciudadana y transparencia municipal.
+- id: segundo-toledo-5a9dd654
+  tema: transparencia
+  resumen: Poner en marcha un tablero de obras, contratación abierta y mejora de procesos, con información trimestral.
+  cita: Gobierno abierto y ejecución Tablero de obras, contratación abierta, integridad, mejora de procesos y evaluación.
+  pagina: 15
+  cita_verificada: true
+  contexto:
+  - texto: Información trimestral y planes de mejora.
+    pagina: 15
+  - texto: Tablero público de obras y compromisos con actualización trimestral.
+    pagina: 18
+  - texto: Presupuesto institucional y cooperación.
+    pagina: 15
+  enfoques:
+  - transparencia-informacion-publica
+  - transparencia-modernizacion-municipal
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Tablero de obras, contratación abierta, integridad" nombra tipos de herramientas sin cantidad ni
+          alcance medible.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Tablero de obras, contratación abierta, integridad, mejora de procesos y evaluación» enumera instrumentos
+          y acciones sin una cantidad o cobertura verificable.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra herramientas generales como un "Tablero público de obras y compromisos" y "planes de mejora",
+          pero sin cuantificar su alcance o resultado.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"actualización trimestral" es una periodicidad, no una fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Información trimestral» y «actualización trimestral» establecen periodicidad, no una fecha de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Las referencias a "Información trimestral" y "actualización trimestral" describen una periodicidad,
+          no cuándo estará implementado el sistema.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Presupuesto institucional y cooperación" es genérico, sin monto ni rubro o fuente nombrada.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Presupuesto institucional y cooperación» menciona fuentes genéricas sin monto, rubro específico ni
+          cooperación identificada.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona de forma genérica "Presupuesto institucional y cooperación" sin indicar montos, rubros específicos
+          ni organismos cooperantes.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Transparencia y gestión de obras municipales son funciones del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «contratación abierta» y el «tablero público de obras y compromisos» son instrumentos de transparencia
+          y gestión municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Implementar un "Tablero de obras, contratación abierta, integridad, mejora de procesos y evaluación"
+          depende directamente de la administración municipal.
+- id: segundo-toledo-99c4675b
+  tema: rural
+  resumen: Ejecutar el programa Municipio en Territorio con gabinetes parroquiales, ferias de servicios y jornadas periódicas
+    en las ocho unidades territoriales.
+  cita: Gabinetes parroquiales, ferias de servicios y seguimiento de compromisos.
+  pagina: 15
+  cita_verificada: true
+  contexto:
+  - texto: Municipio en Territorio
+    pagina: 15
+  - texto: Jornadas periódicas en las ocho unidades territoriales.
+    pagina: 15
+  - texto: Presupuesto institucional.
+    pagina: 15
+  enfoques:
+  - rural-servicios-cercanos
+  rubrica:
+    meta:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Menciona 'jornadas periódicas en las ocho unidades territoriales', una cobertura definida de ocho unidades.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto asigna a las jornadas una cobertura concreta al señalar «en las ocho unidades territoriales».
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque menciona "las ocho unidades territoriales", plantea "Gabinetes parroquiales, ferias de servicios"
+          y "Jornadas periódicas" sin precisar cuántas se realizarán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Jornadas periódicas'' es periodicidad, no indica cuándo estará cumplida.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Jornadas periódicas» expresa recurrencia, pero no una fecha o duración para cumplir la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La expresión "Jornadas periódicas" indica una periodicidad indefinida y no establece cuándo estará
+          cumplida la propuesta.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Presupuesto institucional'' es genérico, sin rubro ni monto.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Presupuesto institucional» es una referencia genérica que no identifica monto, rubro específico ni
+          mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La referencia genérica a "Presupuesto institucional" no identifica un monto ni un rubro o fuente específica
+          de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Gabinetes parroquiales y ferias de servicios son actividades de participación y gestión municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «gabinetes parroquiales, ferias de servicios y seguimiento de compromisos» son actividades municipales
+          de atención territorial y participación ciudadana.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El despliegue de "Gabinetes parroquiales, ferias de servicios y seguimiento de compromisos" forma parte
+          de las funciones municipales de participación y atención ciudadana.
+- id: segundo-toledo-d1613a22
+  tema: transparencia
+  resumen: Crear un Banco Cantonal de Proyectos con ficha única, prefactibilidad, priorización y cartera financiable, operativo
+    en el primer año.
+  cita: Banco Cantonal de Proyectos Ficha única, prefactibilidad, priorización y cartera financiable.
+  pagina: 15
+  cita_verificada: true
+  contexto:
+  - texto: Eje 6. Municipio cercano, digital, eficiente y transparente
+    pagina: 15
+  - texto: Banco operativo durante el primer año.
+    pagina: 15
+  enfoques:
+  - transparencia-control-recursos
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Banco Cantonal de Proyectos" es un sistema sin cantidad de proyectos ni alcance medible.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Banco Cantonal de Proyectos» nombra un instrumento de gestión, pero no cuantifica proyectos, cobertura
+          ni resultados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra un sistema institucional ("Banco Cantonal de Proyectos") sin establecer una cantidad o cobertura
+          verificable de proyectos.
+    plazo:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El contexto dice "Banco operativo durante el primer año".
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El contexto establece expresamente «Banco operativo durante el primer año».
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El contexto establece un plazo concreto al señalar "Banco operativo durante el primer año".
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Habla de "cartera financiable" pero no indica monto ni fuente para el banco.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Cartera financiable» no identifica cuánto costará el banco ni con qué fuente se financiará.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona el costo ni la fuente de recursos para implementar el "Banco Cantonal de Proyectos".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Un banco de proyectos municipal es gestión administrativa propia del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «prefactibilidad, priorización y cartera financiable» de un banco cantonal corresponde a la planificación
+          y gestión municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Implementar un "Banco Cantonal de Proyectos" con "prefactibilidad, priorización y cartera financiable"
+          es parte de la planificación y gestión administrativa propia del Municipio.
+- id: segundo-toledo-3b7a3125
+  tema: transparencia
+  resumen: No iniciará proyectos de inversión de gran escala sin estudios, fuente de financiamiento, costos de operación,
+    análisis de riesgos y seguimiento público.
+  cita: Ningún proyecto de inversión de gran escala se iniciará sin estudios suficientes, fuente de financiamiento identificada,
+    costos de operación y mantenimiento, análisis de riesgos y mecanismo de seguimiento público.
+  pagina: 16
+  cita_verificada: true
+  contexto:
+  - texto: 4.4 Regla de responsabilidad fiscal
+    pagina: 16
+  enfoques:
+  - transparencia-control-recursos
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Es una regla de procedimiento ("Ningún proyecto de gran escala se iniciará sin estudios") sin cantidad
+          ni resultado verificable.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La regla «Ningún proyecto de inversión de gran escala se iniciará sin estudios suficientes» no cuantifica
+          los proyectos comprendidos ni fija un resultado medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Al establecer que 'Ningún proyecto de inversión de gran escala se iniciará sin estudios suficientes',
+          se enuncia una regla general sobre un conjunto indeterminado de proyectos sin precisar una cantidad verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No indica cuándo estará cumplida.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La condición «se iniciará sin estudios suficientes» establece un requisito previo, pero no una fecha
+          de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni el apartado '4.4 Regla de responsabilidad fiscal' fijan una fecha o plazo para implementar
+          esta regla y su 'mecanismo de seguimiento público'.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Exige identificar la fuente de cada proyecto, pero no dice de dónde saldrá el dinero de esta propuesta.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Exigir una «fuente de financiamiento identificada» para futuros proyectos no identifica el financiamiento
+          de esta propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque exige 'fuente de financiamiento identificada' para futuros proyectos, el texto no indica costos
+          ni financiamiento para implementar el 'mecanismo de seguimiento público'.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El Municipio decide sobre sus propios proyectos de inversión y su seguimiento público.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Exigir «estudios suficientes», «análisis de riesgos» y «seguimiento público» para la inversión municipal
+          está dentro de sus atribuciones administrativas y de transparencia.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Establecer requisitos previos y un 'mecanismo de seguimiento público' para los proyectos de inversión
+          municipales depende directamente de la administración del Municipio.
+- id: segundo-toledo-ab5dab1a
+  tema: transparencia
+  resumen: La Alcaldía conducirá un comité mensual de ejecución y publicará un informe trimestral simplificado.
+  cita: La Alcaldía conducirá un comité mensual de ejecución y publicará un informe trimestral simplificado.
+  pagina: 16
+  cita_verificada: true
+  contexto:
+  - texto: 4.1 Gestión por resultados
+    pagina: 16
+  enfoques:
+  - transparencia-modernizacion-municipal
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Fija un "comité mensual de ejecución" y un "informe trimestral simplificado" como productos verificables.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Un comité mensual de ejecución» y «un informe trimestral simplificado» describen mecanismos periódicos
+          de gestión, sin cuantificar un resultado o cobertura.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Conducir "un comité mensual de ejecución" y publicar "un informe trimestral simplificado" describe
+          rutinas administrativas sin fijar un alcance o meta cuantificable de resultados.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Mensual y trimestral son periodicidades, no fecha de cumplimiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mensual» y «trimestral» son periodicidades, no fechas de cumplimiento de la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Las referencias "mensual" y "trimestral" indican únicamente periodicidad, lo cual no cuenta como plazo
+          de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La conducción del «comité mensual» y la publicación del «informe trimestral» no tienen un monto ni
+          una fuente de financiamiento señalados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se indica con qué recursos o presupuesto se financiará esta actividad.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La rendición de cuentas y transparencia dependen de la Alcaldía.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Que «la Alcaldía conducirá un comité» y «publicará un informe» corresponde a su gestión interna y transparencia.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La organización interna mediante "un comité mensual de ejecución" y la transparencia a través de "un
+          informe trimestral" dependen directamente de la Alcaldía.
+- id: segundo-toledo-48aaa584
+  tema: rural
+  resumen: Establecer una agenda anual con la cabecera y las siete parroquias rurales, con convenios que definan aportes,
+    cronogramas y mantenimiento.
+  cita: Se establecerá una agenda anual con la cabecera y las siete parroquias rurales. Los convenios definirán aportes, responsabilidades,
+    cronogramas, fiscalización y mantenimiento.
+  pagina: 17
+  cita_verificada: true
+  contexto:
+  - texto: 4.5 Articulación territorial
+    pagina: 17
+  enfoques:
+  - rural-coordinacion-inversiones
+  rubrica:
+    meta:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Establece "una agenda anual con la cabecera y las siete parroquias rurales", con alcance cuantificado.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «agenda anual con la cabecera y las siete parroquias rurales» establece una cobertura territorial
+          cuantificada.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Define un alcance territorial exacto y verificable al comprometer una agenda y convenios "con la cabecera
+          y las siete parroquias rurales".
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Agenda anual" es una periodicidad y no se indica cuándo estará cumplida.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Anual» indica periodicidad y los «cronogramas» se definirán posteriormente, sin señalar una fecha
+          de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La expresión "agenda anual" indica únicamente una periodicidad y no el plazo en que se suscribirá o
+          entrará en vigor el acuerdo inicial.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Los convenios definirán "aportes" pero no se indica monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Que los convenios «definirán aportes» no identifica todavía montos, fuentes ni un mecanismo concreto
+          de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque indica que "Los convenios definirán aportes", no señala ningún monto ni fuente específica de
+          financiamiento en el plan.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La articulación con parroquias rurales mediante convenios está en manos del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Establecer una agenda y convenios con «la cabecera y las siete parroquias rurales» corresponde a la
+          articulación territorial municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La "Articulación territorial" y la firma de convenios de coordinación con "las siete parroquias rurales"
+          están dentro de las facultades del Municipio.
+- id: segundo-toledo-0ed1ded0
+  tema: transparencia
+  resumen: Establecer mesas de diálogo con organizaciones sociales, productivas, comunitarias y académicas como mecanismo
+    periódico y público.
+  cita: Mesas de diálogo con organizaciones sociales, productivas, comunitarias y académicas.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5. Seguimiento, evaluación y rendición de cuentas
+    pagina: 18
+  - texto: 5.2 Mecanismos periódicos y públicos
+    pagina: 18
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Mesas de diálogo" no indica cuántas ni con cuántos participantes.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mesas de diálogo con organizaciones sociales, productivas, comunitarias y académicas» no indica cuántas
+          mesas se realizarán ni su cobertura.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo nombra el mecanismo de "Mesas de diálogo" sin indicar cuántas se realizarán ni qué resultado medible
+          tendrán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo hay mecanismos "periódicos", sin fecha de cumplimiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mecanismos periódicos y públicos» expresa periodicidad genérica, pero no una fecha de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto solo alude a "Mecanismos periódicos", sin establecer una fecha ni plazo de implementación.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «Mesas de diálogo» no menciona costos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona ningún costo ni fuente de recursos para organizar las mesas de diálogo.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La participación ciudadana y la rendición de cuentas son competencia municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las «Mesas de diálogo» dentro del «Seguimiento, evaluación y rendición de cuentas» corresponden a participación
+          ciudadana y transparencia municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Organizar "Mesas de diálogo" para "rendición de cuentas" está plenamente en manos del Municipio dentro
+          de sus funciones de participación ciudadana.
+- id: segundo-toledo-58b0c869
+  tema: transparencia
+  resumen: Crear canales presenciales y virtuales para solicitudes, sugerencias, alertas y denuncias con trazabilidad de respuesta.
+  cita: Canales presenciales y virtuales para solicitudes, sugerencias, alertas y denuncias, con trazabilidad de respuesta.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.2 Mecanismos periódicos y públicos
+    pagina: 18
+  enfoques:
+  - transparencia-participacion-ciudadana
+  - transparencia-modernizacion-municipal
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Menciona "canales presenciales y virtuales" sin cantidad ni alcance concreto.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Canales presenciales y virtuales» describe tipos de mecanismos sin indicar su cantidad ni una cobertura
+          medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo enuncia un tipo de herramienta, "Canales presenciales y virtuales para solicitudes, sugerencias,
+          alertas y denuncias", sin cuantificar su alcance ni cantidad.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración; "mecanismos periódicos" es solo periodicidad.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mecanismos periódicos y públicos» no establece una fecha o duración para implementar los canales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No indica cuándo estarán operativos los canales, pues la mención contextual a "Mecanismos periódicos"
+          alude a una frecuencia y no a un plazo de implementación.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «Canales presenciales y virtuales» no menciona costos ni fuentes o mecanismos de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se especifica monto ni origen de los fondos para habilitar los "Canales presenciales y virtuales".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Los canales de participación y denuncias son parte de la transparencia y trámites municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los canales para «solicitudes, sugerencias, alertas y denuncias, con trazabilidad de respuesta» corresponden
+          a la participación ciudadana y atención municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Implementar "Canales presenciales y virtuales para solicitudes, sugerencias, alertas y denuncias" es
+          parte de las atribuciones municipales de participación ciudadana y transparencia.
+- id: segundo-toledo-58c45138
+  tema: transparencia
+  resumen: Realizar rendición de cuentas anual en la cabecera y jornadas territoriales en las parroquias.
+  cita: Rendición de cuentas anual en la cabecera y jornadas territoriales en las parroquias.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.2 Mecanismos periódicos y públicos
+    pagina: 18
+  - texto: Cabildos y reportes por parroquia y cabecera.
+    pagina: 18
+  enfoques:
+  - transparencia-informacion-publica
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Rendición de cuentas anual'' y ''jornadas territoriales'' no dicen cuántas jornadas ni cobertura.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Rendición de cuentas anual en la cabecera y jornadas territoriales en las parroquias» no establece
+          una cantidad de jornadas ni una cobertura territorial cuantificada.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona "Rendición de cuentas anual en la cabecera y jornadas territoriales en las parroquias" y "Cabildos
+          y reportes", sin especificar cuántas jornadas o parroquias se cubrirán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Anual'' es una periodicidad, que no cuenta como plazo.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Anual» indica periodicidad de la rendición de cuentas, no un plazo de cumplimiento de la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Las referencias a "Rendición de cuentas anual" y "Mecanismos periódicos" indican únicamente una periodicidad
+          y no un plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Cabildos y reportes por parroquia y cabecera» no identifica montos ni fuentes o mecanismos de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no señala con qué recursos ni a qué costo se organizarán las "jornadas territoriales" y los
+          "Cabildos y reportes".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La rendición de cuentas y la participación ciudadana son responsabilidad municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «Rendición de cuentas» y los «Cabildos y reportes» corresponden a las funciones municipales de transparencia
+          y participación ciudadana.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Realizar la "Rendición de cuentas anual" y organizar "Cabildos" parroquiales son obligaciones y competencias
+          propias del Municipio.
+- id: segundo-toledo-8992f2b7
+  tema: transparencia
+  resumen: Fortalecer controles de contratación y bienes, gestionará conflictos de interés, protegerá canales de denuncia
+    y aplicará medidas anticorrupción.
+  cita: fortalecerá controles de contratación y bienes, gestionará conflictos de interés, protegerá canales de denuncia y
+    aplicará medidas de prevención de corrupción.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.3 Integridad pública
+    pagina: 18
+  enfoques:
+  - transparencia-control-recursos
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Fortalecerá controles'' y ''aplicará medidas'' son verbos genéricos sin cantidad ni resultado verificable.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Las acciones «fortalecerá controles», «gestionará conflictos de interés» y «aplicará medidas» no establecen
+          cantidades ni resultados medibles.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Plantea acciones con verbos genéricos como "fortalecerá controles de contratación y bienes" y "aplicará
+          medidas de prevención" sin metas medibles.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La sección «5.3 Integridad pública» y las acciones anunciadas no fijan fechas ni duración.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona ninguna fecha ni horizonte temporal para cumplir estas medidas.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de fortalecer «controles de contratación y bienes» no menciona costos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no señala costos ni fuentes de financiamiento para implementar las acciones propuestas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Controles de contratación y prevención de corrupción internos son responsabilidad municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «controles de contratación y bienes», la gestión de conflictos de interés y los «canales de denuncia»
+          pertenecen a la administración y transparencia municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La administración interna para que el Municipio gestione "controles de contratación y bienes" y "canales
+          de denuncia" propios está plenamente en sus manos.
+- id: segundo-toledo-9470ccf9
+  tema: transparencia
+  resumen: Habilitar un portal de transparencia con presupuesto, contratación, cronogramas, avances e indicadores.
+  cita: Portal de transparencia con presupuesto, contratación, cronogramas, avances e indicadores.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.2 Mecanismos periódicos y públicos
+    pagina: 18
+  enfoques:
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'Nombra un producto único y definido: un "Portal de transparencia con presupuesto, contratación, cronogramas,
+          avances e indicadores".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Portal de transparencia con presupuesto, contratación, cronogramas, avances e indicadores» nombra
+          una herramienta y sus contenidos sin una meta cuantificada.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra únicamente un sistema informático, "Portal de transparencia con presupuesto, contratación, cronogramas,
+          avances e indicadores", sin fijar cantidad o cobertura verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha; "mecanismos periódicos" no es un plazo.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El contexto «Mecanismos periódicos y públicos» no fija una fecha para poner en funcionamiento el portal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No establece fecha ni plazo de entrega para el "Portal de transparencia", ya que "Mecanismos periódicos"
+          refiere a regularidad y no a cuándo estará listo.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Con presupuesto» describe información que publicará el portal, no un monto ni una fuente para financiarlo.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona costo alguno ni fuente de recursos para crear el "Portal de transparencia".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La transparencia municipal es competencia del GAD.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Un «Portal de transparencia» sobre contratación y avances corresponde a las funciones municipales de
+          transparencia y rendición de cuentas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Habilitar un "Portal de transparencia con presupuesto, contratación, cronogramas, avances e indicadores"
+          sobre la gestión local depende directamente del Municipio.
+- id: segundo-toledo-a9363ad5
+  tema: transparencia
+  resumen: Convocar cabildos abiertos, asambleas y audiencias públicas para proyectos de impacto.
+  cita: Cabildos abiertos, asambleas y audiencias públicas para proyectos de impacto.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.2 Mecanismos periódicos y públicos
+    pagina: 18
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Cabildos abiertos, asambleas y audiencias públicas" no dicen cuántos.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Cabildos abiertos, asambleas y audiencias públicas» enumera mecanismos sin precisar cantidades ni
+          cobertura.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Mencionar 'Cabildos abiertos, asambleas y audiencias públicas para proyectos de impacto' solo nombra
+          tipos de espacios participativos sin definir cuántos se convocarán ni bajo qué umbral verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Mecanismos periódicos" es periodicidad, no fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mecanismos periódicos y públicos» indica periodicidad genérica, pero no una fecha de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El título 'Mecanismos periódicos y públicos' alude a una periodicidad indefinida y no establece una
+          fecha o plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona costo ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «cabildos abiertos, asambleas y audiencias públicas» no menciona costos ni fuentes
+          de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no hace ninguna referencia al costo ni a la fuente de financiamiento de estos espacios de
+          participación.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La participación ciudadana es competencia del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «cabildos abiertos, asambleas y audiencias públicas» son mecanismos de participación ciudadana
+          que puede organizar el Municipio.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Convocar 'Cabildos abiertos, asambleas y audiencias públicas' es una función propia del Municipio en
+          materia de participación ciudadana y transparencia.
+- id: segundo-toledo-c157369d
+  tema: transparencia
+  resumen: Realizar evaluación de resultados, ajustes y balance de cierre dentro del seguimiento estratégico de la gestión.
+  cita: Evaluación de resultados, ajustes y balance de cierre.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.1 Sistema de seguimiento
+    pagina: 18
+  - texto: Estratégico
+    pagina: 18
+  - texto: Consolidación de programas, corredores y servicios; evaluación intermedia y ajustes.
+    pagina: 10
+  enfoques:
+  - transparencia-modernizacion-municipal
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Evaluación de resultados, ajustes y balance de cierre" no dice cuánto ni qué resultado verificable.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Evaluación de resultados, ajustes y balance de cierre» no fija cantidades, cobertura ni resultados
+          verificables específicos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Plantear una "Evaluación de resultados, ajustes y balance de cierre" dentro de un "Sistema de seguimiento"
+          describe procesos internos sin un resultado cuantificado.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Evaluación intermedia" no tiene fecha ni duración.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Balance de cierre» y «evaluación intermedia» no están vinculados a fechas o etapas con duración definida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Términos como "evaluación intermedia" y "balance de cierre" no constituyen fechas ni plazos concretos
+          verificables.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El «Sistema de seguimiento» no señala montos ni fuentes para financiar la evaluación.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona ningún rubro presupuestario ni costo para implementar el "Sistema de seguimiento".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El seguimiento y la transparencia de la gestión municipal están en manos del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «evaluación de resultados» y los «ajustes» dentro del «Sistema de seguimiento» corresponden a la
+          gestión y rendición de cuentas municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Realizar el seguimiento y la "Evaluación de resultados" de sus propios "programas, corredores y servicios"
+          compete plenamente al Municipio.
+- id: segundo-toledo-e1efbddd
+  tema: transparencia
+  resumen: Facilitar la conformación y el ejercicio de veedurías ciudadanas conforme a la normativa vigente.
+  cita: Facilitación de veedurías ciudadanas conforme a la normativa.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5. Seguimiento, evaluación y rendición de cuentas
+    pagina: 18
+  - texto: 5.2 Mecanismos periódicos y públicos
+    pagina: 18
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Facilitación de veedurías ciudadanas'' no dice cuántas ni qué resultado verificable.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Facilitación de veedurías ciudadanas conforme a la normativa» no determina cuántas veedurías se facilitarán
+          ni su cobertura.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo enuncia de manera general la "Facilitación de veedurías ciudadanas conforme a la normativa" sin
+          establecer una cantidad o resultado medible.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Mecanismos periódicos y públicos'' es periodicidad, no fecha de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mecanismos periódicos y públicos» no establece una fecha o duración para cumplir la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto menciona "Mecanismos periódicos", lo que refiere a frecuencia y no a una fecha o plazo
+          de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Facilitación de veedurías ciudadanas conforme a la normativa» no menciona costos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no indica ningún monto ni mecanismo de financiamiento para facilitar las veedurías.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Facilitar veedurías y transparencia depende del propio Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «facilitación de veedurías ciudadanas» corresponde a las funciones municipales de participación
+          ciudadana y transparencia.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La "Facilitación de veedurías ciudadanas" y la rendición de cuentas sobre la gestión local forman parte
+          de las obligaciones de participación y transparencia del Municipio.
+- id: segundo-toledo-ff0c42ae
+  tema: transparencia
+  resumen: Publicar un informe anual de cumplimiento del plan de trabajo, del Plan Operativo Anual y del presupuesto.
+  cita: Informe de cumplimiento del plan, POA y presupuesto.
+  pagina: 18
+  cita_verificada: true
+  contexto:
+  - texto: 5.1 Sistema de seguimiento
+    pagina: 18
+  - texto: Informes periódicos del plan de trabajo y del Plan Operativo Anual.
+    pagina: 18
+  enfoques:
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Informe de cumplimiento del plan, POA y presupuesto'' no precisa cantidad ni resultado verificable
+          más allá de informes periódicos.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Informe de cumplimiento del plan, POA y presupuesto» identifica un tipo de informe, pero no establece
+          una cantidad ni una cobertura medible de entregas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Menciona la emisión de un "Informe de cumplimiento del plan, POA y presupuesto" e "Informes periódicos"
+          sin establecer una cantidad concreta.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Informes periódicos'' es una periodicidad, no un plazo.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Informes periódicos» no fija una fecha de cumplimiento y solo expresa periodicidad.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La frase "Informes periódicos" alude solo a una periodicidad no definida, lo cual no constituye un
+          plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona costo ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La palabra «presupuesto» identifica un objeto del informe, no el monto o la fuente para financiar su
+          elaboración.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se indica ningún costo ni fuente de recursos para operar el "Sistema de seguimiento" y elaborar
+          los informes.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La transparencia y rendición de cuentas son responsabilidad municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Informar sobre el cumplimiento del «plan, POA y presupuesto» forma parte de la transparencia y rendición
+          de cuentas municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La transparencia y evaluación mediante el "Informe de cumplimiento del plan, POA y presupuesto" son
+          atribuciones propias de la administración municipal.

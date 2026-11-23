@@ -194,7 +194,19 @@ def procesar_documento(c: Candidato, temas: list[Tema], eq: Equipo, cache: Cache
     except RuntimeError as e:  # la cobertura es una segunda vuelta: si falla, se publica lo ya verificado
         if isinstance(e, PresupuestoAgotado):
             raise
-        rep.errores.append(f"{c.id}: auditoría de cobertura no disponible ({str(e)[:120]})")
+        if eq.cobertura_respaldo:
+            respaldo = eq.cobertura_respaldo
+            try:
+                cob = cache.obtener("cobertura", p.version, respaldo.modelo, huella([texto.sha256, sorted(verificadas)]), Extraccion,
+                                    lambda: llamar(respaldo, sol, Extraccion))
+                incorporar(cob.propuestas, "cobertura")
+                rep.errores.append(f"{c.id}: {eq.cobertura.modelo} no auditó cobertura ({str(e)[:120]}); se usó {respaldo.modelo}")
+            except RuntimeError as error_respaldo:
+                if isinstance(error_respaldo, PresupuestoAgotado):
+                    raise
+                rep.errores.append(f"{c.id}: auditoría de cobertura no disponible ({str(e)[:120]}; respaldo: {str(error_respaldo)[:120]})")
+        else:
+            rep.errores.append(f"{c.id}: auditoría de cobertura no disponible ({str(e)[:120]})")
 
     rep.documentos[c.id] = {"paginas": len(paginas), "escaneado": texto.escaneado, "verificadas": len(verificadas), "descartadas": len(descartadas)}
     rep.descartadas += descartadas

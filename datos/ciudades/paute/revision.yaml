@@ -1,0 +1,25 @@
+# Decisiones humanas. El pipeline las re-aplica en cada corrida (no se pierden al reprocesar).
+#
+# resumen: corrección del resumen escrito por la IA. Regla: el resumen no puede contener datos
+#   (cifras, años, montos, plazos) que no estén en la cita o su contexto verificados, porque el
+#   votante lo lee como si lo dijera el plan. Los jurados nunca ven el resumen, así que corregirlo
+#   no cambia ninguna calificación.
+propuestas:
+  david-idrovo-ddddf6a8:
+    resumen: Realizar una evaluación independiente de los resultados y la pertinencia para definir ajustes.
+    nota: El resumen decía "de medio término en 2029" y "con informe público y plan de mejora", datos que no están en la cita ni en su contexto.
+  david-mendez-3c51796e:
+    resumen: Realizar estudios e intervenciones de prevención y mitigación de riesgos naturales y antrópicos, reduciendo hasta 450 los habitantes expuestos en zonas críticas.
+    nota: El resumen decía "al 2031", dato que no está en la cita ni en su contexto.
+  david-mendez-833c7e19:
+    resumen: Fortalecer la gestión de residuos sólidos y mejorar su recolección, tratamiento y disposición final, manteniendo operativa una solución técnica.
+    nota: El resumen decía "al 2031", dato que no está en la cita ni en su contexto.
+  david-mendez-47d92019:
+    resumen: Regenerar espacios públicos y equipamientos comunitarios, mejorando o recuperando 15 espacios o equipamientos.
+    nota: El resumen decía "al 2031", dato que no está en la cita ni en su contexto.
+  ulises-astudillo-31c914f4:
+    resumen: Ejecutar campañas puerta a puerta de esterilización y vacunación de mascotas en el centro cantonal y las parroquias, en coordinación con el MSP.
+    nota: El resumen decía "8 campañas", dato que no está en la cita ni en su contexto.
+  romulo-gonzalez-4243ead2:
+    resumen: Diseñar y construir un puente carrozable que una Paute con Tutucán.
+    nota: El resumen decía "con culminación prevista en el cuarto año", dato que no está en la cita ni en su contexto.

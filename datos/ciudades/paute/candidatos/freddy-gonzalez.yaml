@@ -1,0 +1,1292 @@
+# Generado por el pipeline. Ediciones: usar revision.yaml
+id: freddy-gonzalez
+nombre: Freddy Damián González Cárdenas
+lista: 63-1
+organizacion: Alianza La Esperanza Nos Une
+foto: fuentes/ciudades/paute/candidatos/freddy-gonzalez/foto_2026-11-20.webp
+foto_fuente:
+  url: https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/8788
+  titulo: Foto oficial publicada por el CNE (Voto Informado)
+  consultado: '2026-11-20'
+  archivo: fuentes/ciudades/paute/candidatos/freddy-gonzalez/foto_2026-11-20.webp
+plan_trabajo:
+  disponible: true
+  fuente:
+    url: https://backend-apps.cne.gob.ec/vi/api/Catalogos/PlanTrabajo/140/8788/3827
+    titulo: Plan de trabajo de Freddy Damián González Cárdenas — Alcaldía de Paute 2027-2031 (CNE)
+    consultado: '2026-11-20'
+    archivo: fuentes/ciudades/paute/candidatos/freddy-gonzalez/plan-de-trabajo_2026-11-20.pdf
+  paginas: 40
+  sha256: 22305943c0e284ae035868657bc1b21af9df16613cd1fb1797cdc0f4fda288d1
+propuestas:
+- id: freddy-gonzalez-819f35fa
+  tema: empleo
+  resumen: Impulsar el comercio local, la innovación y la economía popular y solidaria.
+  cita: impulsaremos con decisión al comercio local, la innovación y la economía popular y solidaria
+  pagina: 3
+  cita_verificada: true
+  contexto:
+  - texto: 1. MARCO IDEOLÓGICO Y POLÍTICO
+    pagina: 3
+  enfoques:
+  - empleo-mercados-ventas
+  - empleo-apoyar-emprendimientos
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Impulsaremos con decisión al comercio local" es un verbo genérico sin cantidad.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La expresión «impulsaremos con decisión al comercio local» señala una intención sin cantidad, cobertura
+          ni resultado medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Expresa únicamente una intención genérica ("impulsaremos con decisión al comercio local, la innovación
+          y la economía popular y solidaria") sin metas numéricas ni resultados verificables.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Ni «impulsaremos con decisión» ni el contexto «MARCO IDEOLÓGICO Y POLÍTICO» establecen un plazo de
+          cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto establecen cuándo se cumplirá esta propuesta dentro del período de gestión.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El compromiso de impulsar «el comercio local, la innovación y la economía popular y solidaria» no identifica
+          recursos ni costos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona ningún presupuesto, monto ni fuente de recursos para impulsar estos sectores económicos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El desarrollo económico local y la regulación de actividades económicas son competencia municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El impulso al «comercio local» y a «la economía popular y solidaria» forma parte del desarrollo económico
+          local municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El fomento al "comercio local, la innovación y la economía popular y solidaria" forma parte de las
+          funciones municipales de desarrollo económico local.
+- id: freddy-gonzalez-d48e1d1f
+  tema: seguridad
+  resumen: Abordar la seguridad ciudadana mediante la prevención, el fortalecimiento del tejido social y el rescate del espacio
+    público para la convivencia.
+  cita: Asimismo, abordaremos la seguridad ciudadana desde un enfoque integral, fortaleciendo el tejido social, la prevención
+    y el rescate del espacio público como lugar de encuentro y convivencia pacífica.
+  pagina: 3
+  cita_verificada: true
+  contexto:
+  - texto: 1. MARCO IDEOLÓGICO Y POLÍTICO
+    pagina: 3
+  enfoques:
+  - seguridad-comunidad-y-convivencia
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo expresa intención con verbos genéricos como "fortaleciendo el tejido social" y "rescate del espacio
+          público", sin cantidad ni alcance.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La expresión «fortaleciendo el tejido social, la prevención y el rescate del espacio público» no establece
+          cantidades ni resultados delimitados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta utiliza expresiones genéricas como 'abordaremos la seguridad ciudadana' y 'fortaleciendo
+          el tejido social' sin fijar cantidades, porcentajes ni obras físicas concretas.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal; el contexto es solo "MARCO IDEOLÓGICO Y POLÍTICO".
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta «abordaremos la seguridad ciudadana desde un enfoque integral» no indica cuándo estará
+          cumplida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto en '1. MARCO IDEOLÓGICO Y POLÍTICO' establecen una fecha, año o duración
+          para cumplir la propuesta.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente de recursos.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El compromiso de «fortaleciendo el tejido social, la prevención y el rescate del espacio público» no
+          identifica montos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no menciona ningún monto, partida presupuestaria ni fuente de financiamiento para las acciones
+          planteadas.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Prevención y rescate del espacio público son funciones municipales, aunque la seguridad ciudadana se
+          coordine con otros niveles.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «prevención» y el «rescate del espacio público» corresponden a funciones municipales de convivencia,
+          seguridad preventiva y gestión del espacio público.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La prevención social y 'el rescate del espacio público como lugar de encuentro y convivencia pacífica'
+          están dentro de las funciones municipales.
+- id: freddy-gonzalez-e9c6d4bc
+  tema: inclusion
+  resumen: Destinar al menos el 10% de los ingresos no tributarios municipales a programas sociales para grupos de atención
+    prioritaria.
+  cita: el gobierno municipal se compromete a destinar, al menos, el 10% de sus ingresos no tributarios a la planificación
+    y ejecución de programas sociales para la atención a los grupos de atención prioritaria
+  pagina: 4
+  cita_verificada: true
+  contexto:
+  - texto: 1.2. ENFOQUES OBLIGATORIOS
+    pagina: 4
+  enfoques:
+  - inclusion-organizacion-de-programas-sociales
+  rubrica:
+    meta:
+      valor: true
+      consenso: mayoria
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Se compromete a destinar "al menos, el 10% de sus ingresos no tributarios" a programas sociales, una
+          cifra verificable.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El compromiso de destinar «al menos, el 10% de sus ingresos no tributarios» establece una asignación
+          presupuestaria porcentual verificable.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Aunque fija un porcentaje de gasto, solo nombra genéricamente "la planificación y ejecución de programas
+          sociales para la atención a los grupos de atención prioritaria" sin medir cuántos programas se ejecutarán ni a cuántas
+          personas llegarán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El compromiso de «destinar, al menos, el 10%» no indica una fecha ni una etapa de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto establecen una fecha o plazo concreto para ejecutar dichos programas sociales.
+    financiamiento:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: 'Identifica la fuente: "el 10% de sus ingresos no tributarios".'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: 'La propuesta identifica una fuente y una proporción específicas: «el 10% de sus ingresos no tributarios».'
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Identifica una fuente y proporción específica de recursos al comprometer "al menos, el 10% de sus ingresos
+          no tributarios".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El Municipio puede destinar sus propios ingresos a programas sociales para grupos prioritarios.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Destinar ingresos propios a «programas sociales para la atención a los grupos de atención prioritaria»
+          corresponde a las funciones presupuestarias y de inclusión del Municipio.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Destinar "sus ingresos no tributarios" en el presupuesto local y ejecutar "programas sociales para
+          la atención a los grupos de atención prioritaria" es competencia directa del gobierno municipal.
+- id: freddy-gonzalez-5a4eaab7
+  tema: ambiente
+  resumen: Ejecutar acciones de conservación y restauración de recursos hídricos y naturales, manejo de residuos, economía
+    circular y gestión integral del riesgo.
+  cita: Fortalecer la protección de los recursos hídricos y naturales del cantón, la gestión ambiental, la economía circular
+    y la prevención y reducción de riesgos, mediante acciones de conservación, restauración, manejo de residuos y gestión
+    integral del riesgo.
+  pagina: 28
+  cita_verificada: true
+  contexto:
+  - texto: 4.1 OBJETIVOS ESPECÍFICOS
+    pagina: 28
+  - texto: Protección hídrica, restauración, gestión integral del riesgo, economía circular, monitoreo y control ambiental.
+    pagina: 27
+  enfoques:
+  - ambiente-agua-y-naturaleza
+  - ambiente-basura-y-reciclaje
+  - ambiente-prevencion-de-impactos
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo expresa la intención de "fortalecer la protección de los recursos hídricos" sin cantidad ni resultado
+          verificable.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Fortalecer la protección» y realizar «acciones de conservación» no especifican cantidades ni resultados
+          medibles.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta utiliza el verbo genérico "Fortalecer" y enumera áreas de acción sin establecer ninguna
+          cantidad ni resultado verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal en la cita ni en el contexto de "4.1 OBJETIVOS ESPECÍFICOS".
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El contexto «4.1 OBJETIVOS ESPECÍFICOS» no establece una fecha ni una duración para cumplir la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto mencionan fecha, año o duración alguna para cumplir lo propuesto.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente de financiamiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Las «acciones de conservación, restauración, manejo de residuos y gestión integral del riesgo» no tienen
+          monto ni fuente de financiamiento identificados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no indica cuánto costará la propuesta ni de qué fuente saldrán los recursos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La gestión ambiental, el manejo de residuos y la gestión de riesgos son competencias municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «gestión ambiental», el «manejo de residuos» y la «gestión integral del riesgo» corresponden a funciones
+          municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La "protección de los recursos hídricos", el "manejo de residuos" y la "gestión integral del riesgo"
+          corresponden a competencias exclusivas y funciones municipales.
+- id: freddy-gonzalez-7d2433b0
+  tema: empleo
+  resumen: Brindar asistencia técnica y fomento productivo para generar valor agregado, mejorar la comercialización, articular
+    actores e impulsar el turismo sostenible.
+  cita: Fortalecer la economía local mediante el fomento productivo, la asistencia técnica, la generación de valor agregado,
+    la comercialización, el turismo sostenible y la articulación de actores económicos del cantón.
+  pagina: 28
+  cita_verificada: true
+  contexto:
+  - texto: 4.1 OBJETIVOS ESPECÍFICOS
+    pagina: 28
+  - texto: Asistencia técnica, tecnificación, valor agregado, comercialización, turismo sostenible y emprendimientos.
+    pagina: 27
+  enfoques:
+  - empleo-mejorar-produccion
+  - empleo-mercados-ventas
+  - empleo-alianzas-inversion
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Es un objetivo general de "fortalecer la economía local" con verbo genérico y sin cantidades.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Fortalecer la economía local» mediante distintas líneas de acción no fija cantidades, cobertura ni
+          un resultado medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta usa un verbo genérico al plantear "Fortalecer la economía local" mediante líneas generales
+          como "asistencia técnica" sin precisar cantidades.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El apartado «4.1 OBJETIVOS ESPECÍFICOS» no asigna una fecha ni duración al fortalecimiento económico
+          propuesto.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni el contexto fijan un año o plazo para cumplir con "el fomento productivo".
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La enumeración de «asistencia técnica, tecnificación, valor agregado, comercialización, turismo sostenible
+          y emprendimientos» no identifica costos ni fuentes financieras.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona ningún presupuesto, monto o fuente de recursos para "Fortalecer la economía local".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El fomento productivo, el desarrollo económico local y el turismo son competencias municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: El «fomento productivo», el «turismo sostenible» y la «articulación de actores económicos del cantón»
+          se encuadran en el desarrollo económico local municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Impulsar "la economía local", "la comercialización" y "el turismo sostenible" forma parte de las funciones
+          municipales de desarrollo económico.
+- id: freddy-gonzalez-2838b40a
+  tema: transparencia
+  resumen: Modernizar la administración municipal mediante transformación digital, gestión por procesos, planificación institucional
+    y mecanismos de seguimiento.
+  cita: Modernizar la gestión municipal mediante transformación digital, gestión por procesos, información pública, participación
+    ciudadana, planificación institucional y mecanismos de seguimiento que mejoren la eficiencia y transparencia de la administración.
+  pagina: 29
+  cita_verificada: true
+  contexto:
+  - texto: 4.1 OBJETIVOS ESPECÍFICOS
+    pagina: 28
+  - texto: Gestión por procesos, transformación digital, información pública, participación, seguimiento y evaluación.
+    pagina: 28
+  enfoques:
+  - transparencia-modernizacion-municipal
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Modernizar la gestión municipal" es una intención genérica sin cantidad ni resultado verificable.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Modernizar la gestión municipal» mediante diversas herramientas no establece una cantidad, cobertura
+          ni resultado verificable concreto.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Plantea de forma genérica "Modernizar la gestión municipal mediante transformación digital, gestión
+          por procesos" sin indicar metas cuantificables ni resultados verificables.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Los objetivos específicos no traen fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La sección «4.1 OBJETIVOS ESPECÍFICOS» no asigna fechas ni duración a la modernización propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto establecen una fecha o plazo para concretar la modernización municipal.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No se menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Transformación digital, gestión por procesos, información pública» describe ámbitos de actuación sin
+          indicar costos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se menciona ningún monto ni fuente de recursos para financiar la transformación digital o la gestión
+          por procesos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La gestión institucional, transparencia y trámites municipales dependen del propio Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «gestión municipal» y la «planificación institucional» son materias de organización y administración
+          propias del Municipio.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: '"Modernizar la gestión municipal" y sus mecanismos internos de "información pública, participación
+          ciudadana" está plenamente en manos de la administración del Municipio.'
+- id: freddy-gonzalez-0c04230a
+  tema: transparencia
+  resumen: Difundir periódicamente los avances del Plan de Trabajo a través de medios comunitarios y redes sociales.
+  cita: (vii) difusión periódica a través de medios comunitarios y redes sociales
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: Durante el período 2027–2031 se impulsarán mecanismos que permitan informar de manera periódica sobre el avance
+      del presente Plan de Trabajo
+    pagina: 39
+  - texto: • difusión periódica de los avances del Plan de Trabajo;
+    pagina: 39
+  enfoques:
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''difusión periódica'' no dice cuánto ni con qué resultado verificable.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La «difusión periódica a través de medios comunitarios y redes sociales» no cuantifica publicaciones,
+          alcance ni cobertura.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Propone "difusión periódica a través de medios comunitarios y redes sociales" sin fijar una cantidad
+          verificable de productos comunicacionales o cobertura.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo cita el período completo 2027–2031 y una periodicidad, que no cuentan.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Durante el período 2027–2031» abarca toda la administración y «difusión periódica» solo expresa periodicidad,
+          no un plazo de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo menciona una periodicidad indefinida ("difusión periódica") y el período completo de gobierno
+          ("Durante el período 2027–2031"), lo cual no constituye un plazo concreto.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La «difusión periódica de los avances del Plan de Trabajo» no menciona costos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto sobre la "difusión periódica a través de medios comunitarios y redes sociales" no menciona
+          montos ni fuentes de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Difundir el avance de su plan de trabajo es una acción propia del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Informar sobre «los avances del Plan de Trabajo» mediante medios comunitarios y redes sociales corresponde
+          a la transparencia y rendición de cuentas municipales.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Informar sobre "el avance del presente Plan de Trabajo" mediante "difusión periódica" es parte de las
+          funciones municipales de transparencia y rendición de cuentas.
+- id: freddy-gonzalez-24211fc9
+  tema: transparencia
+  resumen: Implementar presupuestos participativos para definir las prioridades de inversión municipal.
+  cita: (iii) presupuestos participativos para definir prioridades de inversión; (iv) cabildos locales en comunidades y barrios
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: 7. MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS
+    pagina: 38
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Menciona 'presupuestos participativos' y 'cabildos locales' sin cantidad ni alcance.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Presupuestos participativos» y «cabildos locales en comunidades y barrios» no especifican cantidades
+          ni cobertura medible.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Se limita a nombrar modalidades generales como "presupuestos participativos" y "cabildos locales en
+          comunidades y barrios" sin definir cantidades ni cobertura medible.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha; el contexto solo habla de mecanismos 'periódicos'.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «MECANISMOS PERIÓDICOS» no establece una fecha ni una duración para implementar las acciones.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La referencia del contexto a mecanismos "PERIÓDICOS" describe una frecuencia y no establece un plazo
+          o fecha de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Presupuestos participativos para definir prioridades de inversión» describe un mecanismo de participación,
+          no los recursos que financiarán su implementación.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no señala ningún monto ni fuente de recursos para organizar los "presupuestos participativos"
+          o los "cabildos locales".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Presupuestos participativos y cabildos son mecanismos de participación municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «presupuestos participativos» y «cabildos locales» son mecanismos de participación ciudadana que
+          el Municipio puede implementar.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Implementar "presupuestos participativos", "cabildos locales" y rendición de cuentas es una función
+          propia de participación ciudadana del gobierno municipal.
+- id: freddy-gonzalez-5e80cdb7
+  tema: transparencia
+  resumen: Promover veedurías ciudadanas y observatorios de gestión para el control social de la administración municipal.
+  cita: (v) veedurías ciudadanas y observatorios de gestión; (vi) portal de transparencia
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: 7. MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS
+    pagina: 38
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Veedurías ciudadanas y observatorios de gestión; portal de transparencia'' nombra tipos sin cantidad.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Veedurías ciudadanas y observatorios de gestión» y «portal de transparencia» nombran mecanismos sin
+          cantidades ni cobertura definida.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Se limita a nombrar "veedurías ciudadanas y observatorios de gestión" y un "portal de transparencia"
+          sin detallar cantidades ni alcance verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: El contexto habla de mecanismos 'periódicos', sin fecha.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Mecanismos periódicos y públicos de rendición de cuentas» no asigna una fecha ni duración de cumplimiento
+          a la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El título "MECANISMOS PERIÓDICOS" alude a una regularidad general y no define cuándo estarán implementados
+          estos instrumentos.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Veedurías ciudadanas y observatorios de gestión» y «portal de transparencia» no incluyen costos ni
+          fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni el contexto mencionan costos o fuentes de financiamiento para estos mecanismos de transparencia.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Transparencia y participación ciudadana son responsabilidades municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las «veedurías ciudadanas», los «observatorios de gestión» y el «portal de transparencia» corresponden
+          a las funciones municipales de participación ciudadana y rendición de cuentas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Habilitar "veedurías ciudadanas y observatorios de gestión" así como un "portal de transparencia" sobre
+          la gestión local está dentro de las competencias municipales.
+- id: freddy-gonzalez-675a4066
+  tema: transparencia
+  resumen: Realizar audiencias públicas anuales de rendición de cuentas con participación de la ciudadanía y líderes comunitarios.
+  cita: (i) audiencias públicas anuales de rendición de cuentas, con presencia de la ciudadanía y de líderes comunitarios
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: 7. MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS
+    pagina: 38
+  enfoques:
+  - transparencia-informacion-publica
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Audiencias públicas anuales" no indica cuántas ni a cuántas personas llegará, solo periodicidad.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Las «audiencias públicas anuales de rendición de cuentas» indican un mecanismo y su periodicidad, pero
+          no una cantidad de audiencias ni una cobertura cuantificada.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Nombra un mecanismo general de "audiencias públicas anuales de rendición de cuentas" sin cuantificar
+          cuántas audiencias o con qué alcance verificable se harán.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Anuales" es una periodicidad, no un plazo de cumplimiento.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La palabra «anuales» establece una periodicidad, que no cuenta como plazo de cumplimiento según la
+          rúbrica.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Los términos "anuales" y "PERIÓDICOS" indican una periodicidad y no cuentan como plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Las «audiencias públicas anuales» con participación ciudadana no incluyen un costo ni una fuente de
+          financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni el contexto mencionan costos o fuentes de financiamiento para realizar las "audiencias
+          públicas anuales".
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La rendición de cuentas y participación ciudadana son responsabilidad municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Las «audiencias públicas» con «presencia de la ciudadanía y de líderes comunitarios» corresponden a
+          las funciones municipales de participación y rendición de cuentas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Organizar "audiencias públicas anuales de rendición de cuentas, con presencia de la ciudadanía" es
+          función propia de participación y transparencia municipal.
+- id: freddy-gonzalez-959cd0bc
+  tema: transparencia
+  resumen: Aplicar el mecanismo de silla vacía en las sesiones del concejo municipal.
+  cita: (ii) silla vacía en las sesiones del concejo; (iii) presupuestos participativos para definir prioridades de inversión
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: 7. MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS
+    pagina: 38
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"silla vacía" y "presupuestos participativos" son mecanismos sin cantidad ni cobertura definida.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La «silla vacía» y los «presupuestos participativos» nombran mecanismos sin establecer cantidades ni
+          resultados medibles.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo enuncia mecanismos generales como "silla vacía en las sesiones del concejo" y "presupuestos participativos"
+          sin fijar una cantidad o resultado medible.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: El contexto solo habla de mecanismos "periódicos", sin fecha ni duración.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El título «MECANISMOS PERIÓDICOS Y PÚBLICOS» no fija una fecha de cumplimiento para estos mecanismos.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El contexto alude a "MECANISMOS PERIÓDICOS", pero una periodicidad no constituye un plazo con fecha
+          o duración de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No indica monto ni fuente de financiamiento.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Los «presupuestos participativos para definir prioridades de inversión» no especifican cómo se financiará
+          la implementación de la propuesta.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se indica ningún monto ni fuente de financiamiento para implementar estos mecanismos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: Las sesiones del concejo y los presupuestos participativos son competencia municipal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: La «silla vacía en las sesiones del concejo» y los «presupuestos participativos» son mecanismos de
+          participación dentro del ámbito municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Aplicar la "silla vacía en las sesiones del concejo" y los "presupuestos participativos" está directamente
+          en manos del gobierno municipal.
+- id: freddy-gonzalez-b296805d
+  tema: transparencia
+  resumen: Crear un portal de transparencia con información presupuestaria, de obras y de contratación.
+  cita: (vi) portal de transparencia con información presupuestaria, de obras y de contratación
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: 7. MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS
+    pagina: 38
+  enfoques:
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Nombra un "portal de transparencia" como tipo de sistema, sin cantidad ni alcance verificable más allá
+          de listar contenidos.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El «portal de transparencia con información presupuestaria, de obras y de contratación» nombra un sistema,
+          pero no cuantifica su cobertura ni sus resultados.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Solo nombra un tipo de herramienta ('portal de transparencia con información presupuestaria, de obras
+          y de contratación') sin especificar cantidad o alcance medible.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha ni duración; el contexto solo habla de "mecanismos periódicos" de rendición de cuentas.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El título «MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS» no establece una fecha de implementación
+          del portal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no menciona ninguna fecha o año de cumplimiento y solo alude a 'MECANISMOS PERIÓDICOS'.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente de financiamiento para el portal.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «portal de transparencia» no menciona un costo ni una fuente o mecanismo de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto mencionan cuánto costará o de dónde saldrán los recursos para implementar
+          el portal.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La transparencia y la publicación de información municipal son competencia del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Publicar «información presupuestaria, de obras y de contratación» corresponde a las funciones municipales
+          de transparencia y rendición de cuentas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: La transparencia y la rendición de cuentas sobre 'información presupuestaria, de obras y de contratación'
+          municipal son competencias directas del Municipio.
+- id: freddy-gonzalez-ccafe5da
+  tema: transparencia
+  resumen: Realizar cabildos locales en comunidades y barrios como mecanismo de participación y rendición de cuentas.
+  cita: (iv) cabildos locales en comunidades y barrios; (v) veedurías ciudadanas y observatorios de gestión
+  pagina: 38
+  cita_verificada: true
+  contexto:
+  - texto: 7. MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS
+    pagina: 38
+  enfoques:
+  - transparencia-participacion-ciudadana
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '''Cabildos locales'' y ''veedurías'' no indican cuántos ni cobertura.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Cabildos locales», «veedurías ciudadanas» y «observatorios de gestión» no tienen cantidades ni cobertura
+          definidas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Se limita a nombrar tipos de instancias como "cabildos locales en comunidades y barrios" y "veedurías
+          ciudadanas y observatorios de gestión" sin precisar cuántos ni con qué cobertura.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay fecha; el título habla de mecanismos 'periódicos', que es periodicidad.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El encabezado «mecanismos periódicos y públicos de rendición de cuentas» indica recurrencia, pero no
+          un plazo de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La referencia del contexto a "MECANISMOS PERIÓDICOS" alude a una periodicidad indeterminada y no a
+          una fecha o plazo de cumplimiento.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La enumeración de «cabildos locales», «veedurías ciudadanas y observatorios de gestión» no incluye
+          costos ni fuentes de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto sobre "cabildos locales" y "observatorios de gestión" no incluye ningún dato sobre costos
+          o fuentes de financiamiento.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La participación ciudadana y la rendición de cuentas son funciones municipales.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «cabildos locales en comunidades y barrios» y las «veedurías ciudadanas» son mecanismos de participación
+          y rendición de cuentas del ámbito municipal.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Organizar "MECANISMOS PERIÓDICOS Y PÚBLICOS DE RENDICIÓN DE CUENTAS" como "cabildos locales en comunidades
+          y barrios" es competencia municipal en participación ciudadana.
+- id: freddy-gonzalez-7194aea1
+  tema: transparencia
+  resumen: Fortalecer los mecanismos de acceso a la información pública del municipio durante el período 2027–2031.
+  cita: fortalecimiento de los mecanismos de acceso a la información pública;
+  pagina: 39
+  cita_verificada: true
+  contexto:
+  - texto: 7.1 MECANISMOS ESPECÍFICOS DEL CANTÓN
+    pagina: 39
+  - texto: Durante el período 2027–2031 se impulsarán mecanismos que permitan informar de manera periódica sobre el avance
+      del presente Plan de Trabajo
+    pagina: 39
+  enfoques:
+  - transparencia-informacion-publica
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: '"Fortalecimiento de los mecanismos de acceso a la información pública" es un verbo genérico sin cantidad
+          ni resultado.'
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El «fortalecimiento de los mecanismos de acceso a la información pública» no precisa cuántos mecanismos
+          se implementarán ni qué resultado medible se alcanzará.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Se limita a enunciar el "fortalecimiento de los mecanismos de acceso a la información pública" sin
+          detallar qué resultado medible se alcanzará.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: El único dato temporal es el período de gobierno completo "2027–2031", que no cuenta como plazo.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: «Durante el período 2027–2031» abarca todo el período de gobierno y no fija un momento específico de
+          cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El único dato temporal es "Durante el período 2027–2031", lo que abarca todo el período de gobierno
+          y no cuenta como plazo específico.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay monto ni fuente.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El «fortalecimiento de los mecanismos de acceso a la información pública» no incluye un monto ni una
+          fuente de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: No se indica con qué presupuesto o fuente de financiamiento se fortalecerán dichos mecanismos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: El acceso a la información pública municipal está en manos del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Los «mecanismos de acceso a la información pública» de la administración local corresponden a las responsabilidades
+          municipales de transparencia.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: El "fortalecimiento de los mecanismos de acceso a la información pública" municipal e informar sobre
+          el "avance del presente Plan de Trabajo" es competencia directa del Municipio.
+- id: freddy-gonzalez-9967ec43
+  tema: transparencia
+  resumen: Abrir espacios de diálogo con la ciudadanía para recoger observaciones y propuestas de mejora a la gestión.
+  cita: espacios de diálogo con la ciudadanía para conocer observaciones y propuestas de mejora;
+  pagina: 39
+  cita_verificada: true
+  contexto:
+  - texto: 7.1 MECANISMOS ESPECÍFICOS DEL CANTÓN
+    pagina: 39
+  enfoques:
+  - transparencia-participacion-ciudadana
+  rubrica:
+    meta:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: Solo dice "espacios de diálogo con la ciudadanía" sin cantidad ni alcance.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: Los «espacios de diálogo con la ciudadanía» no tienen una cantidad ni una cobertura definidas.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: La propuesta solo menciona genéricamente "espacios de diálogo con la ciudadanía" sin especificar una
+          cantidad ni cobertura verificable.
+    plazo:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No hay referencia temporal; solo el título de sección "7.1 MECANISMOS ESPECÍFICOS DEL CANTÓN".
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: La propuesta de «espacios de diálogo» no indica una fecha o un plazo de cumplimiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: Ni la cita ni su contexto incluyen alguna fecha, año o plazo para implementar estos espacios.
+    financiamiento:
+      valor: false
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: false
+        justificacion: No menciona monto ni fuente de recursos.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: false
+        justificacion: El texto sobre «espacios de diálogo» no menciona montos, fuentes ni mecanismos de financiamiento.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: false
+        justificacion: El texto no menciona cuánto costará la propuesta ni de dónde saldrán los recursos.
+    competencia_municipal:
+      valor: true
+      consenso: unanime
+      votos:
+      - proveedor: anthropic
+        modelo: claude-sonnet-5-5
+        valor: true
+        justificacion: La participación ciudadana y los espacios de diálogo son función del Municipio.
+      - proveedor: openai
+        modelo: gpt-6.1-sol
+        valor: true
+        justificacion: Organizar «espacios de diálogo con la ciudadanía» corresponde a las funciones municipales de participación
+          ciudadana.
+      - proveedor: google
+        modelo: gemini-4-carbon
+        valor: true
+        justificacion: Promover la participación ciudadana mediante "espacios de diálogo con la ciudadanía" es una función
+          propia del Municipio.
